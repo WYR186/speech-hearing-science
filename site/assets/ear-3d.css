@@ -479,3 +479,11 @@ html.reduce-motion .ear3d-page *, html.reduce-motion .ear3d-page *::before, html
   .e3-title .e3-tag { display: none; }
   .st-title { font-size: 28px; }
 }
+
+/* Cochlear shape switch: keep the model and study controls unchanged. */
+.cochlea-shape[hidden] { display: none !important; }
+.e3-stage:has(> .cochlea-shape:not([hidden])) { grid-template-rows: auto minmax(0, 1fr) auto; }
+.cochlea-shape { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; padding: 8px 12px; border-bottom: 1px solid var(--lab-line); background: var(--lab); }
+.cochlea-shape .seg button { min-height: 36px; }
+.cochlea-shape .shape-caption { color: var(--lab-muted); font-size: 11px; line-height: 1.35; }
+html[data-lang="mixed"] .cochlea-shape button > .cn-only, html[data-lang="mixed"] .shape-caption > .cn-only { margin-inline-start: .35em; }

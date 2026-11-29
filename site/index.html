@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#0f2420">
   <title>Journey Through the Ear | Speech &amp; Hearing Science</title>
   <link rel="stylesheet" href="assets/style.css">
-  <link rel="stylesheet" href="assets/ear-3d.css?v=2">
-  <script defer src="assets/ear-3d.js?v=2"></script>
+  <link rel="stylesheet" href="assets/ear-3d.css?v=3">
+  <script defer src="assets/ear-3d.js?v=3"></script>
 </head>
 <body class="ear3d-page">
   <a class="skip-link" href="#panel"><span class="en-only">Skip to the lesson panel</span><span class="cn-only">跳到学习面板</span></a>
@@ -43,6 +43,13 @@
 
   <main class="e3-main">
     <section class="e3-stage" aria-label="Model">
+      <div id="cochlea-shape" class="cochlea-shape" hidden>
+        <div class="seg" data-param="cochlea.coiled" role="group" aria-label="Cochlea shape">
+          <button type="button" data-value="false" aria-pressed="true"><span class="en-only">Unrolled</span><span class="cn-only">展开</span></button>
+          <button type="button" data-value="true" aria-pressed="false"><span class="en-only">Spiral 3D</span><span class="cn-only">螺旋 3D</span></button>
+        </div>
+        <span class="shape-caption"><span class="en-only">Same three chambers · schematic cutaway</span><span class="cn-only">同一组三阶 · 解剖示意剖视</span></span>
+      </div>
       <div class="e3-viewport" id="viewport">
         <canvas id="gl" aria-label="3D ear model. Drag to rotate, scroll to zoom, click a structure. With the model focused, arrow keys rotate and plus/minus zoom."></canvas>
         <div id="view2d" class="e3-2d" hidden></div>
