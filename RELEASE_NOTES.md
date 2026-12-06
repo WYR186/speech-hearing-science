@@ -2,6 +2,12 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## Phase 3 — 2026-12-06 · Module 8 (L19–20)
+
+- [Module 8 · Hair Cells & Auditory Codes](https://wyr186.github.io/speech-hearing-science/module-8.html) — six interactive experiments: stereocilia and K⁺/Ca²⁺ transduction, IHC/OHC and prestin feedback, AC/DC receptor potentials, three rate-level fiber types, neural tuning/recruitment/place coding, and phase locking/volley.
+- Added 16 original practice questions and repaired links for L19/L20; retained previous modules and the original 3D models.
+- Source alignment: official L19/L20 slides, final study guide, LA19/LA20 concepts and quiz review.
+
 ## Phase 2 — 2026-12-06 · Module 7 (L17–18)
 
 - [Module 7 · Neurons Review Lab](https://wyr186.github.io/speech-hearing-science/module-7.html) — neuron anatomy, selective permeability, action potential, conduction, chemical synapse, and 12 exam-style checks.
