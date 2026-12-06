@@ -17,6 +17,7 @@
     <p class="e3-title"><span class="en-only">Journey Through the Ear</span><span class="cn-only" lang="zh-Hans">一声入耳</span><span class="e3-tag">3D</span></p>
     <div class="e3-tools">
       <a class="tool" id="module-6-link" href="module-6.html?lang=mixed" title="Module 6 · Cochlea review lab" style="white-space:nowrap;text-decoration:none">M6 <span class="tool-t"><span class="en-only">Review</span><span class="cn-only">复习</span></span></a>
+      <a class="tool" id="module-7-link" href="module-7.html?lang=mixed" title="Module 7 · Neurons review lab" style="white-space:nowrap;text-decoration:none">M7 <span class="tool-t"><span class="en-only">Review</span><span class="cn-only">复习</span></span></a>
       <button type="button" class="tool" id="sound-btn" aria-pressed="false" title="Sound">
         <svg class="i-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
         <svg class="i-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w" d="M17 9l5 6M22 9l-5 6"/></svg>
@@ -108,10 +109,11 @@
   </main>
   <noscript><p class="e3-noscript">This page needs JavaScript.</p></noscript>
   <script>
-    document.getElementById("module-6-link").addEventListener("click", function () {
+    document.querySelectorAll("#module-6-link, #module-7-link").forEach(link => link.addEventListener("click", function () {
       const lang = document.documentElement.dataset.lang;
-      this.href = "module-6.html?lang=" + (["en", "mixed", "cn"].includes(lang) ? lang : "mixed");
-    });
+      this.href = this.id.replace("-link", ".html") + "?lang=" + (["en", "mixed", "cn"].includes(lang) ? lang : "mixed");
+    }));
   </script>
 </body>
 </html>
+
