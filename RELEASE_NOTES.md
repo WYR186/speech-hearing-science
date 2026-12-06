@@ -2,6 +2,12 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## Phase 5 — 2026-12-06 · Module 10 (L23–24)
+
+- [Module 10 · Auditory Perception](https://wyr186.github.io/speech-hearing-science/module-10.html) — auditory streaming with alternating/galloping tones, frequency/tempo/timbre/spatial cues and harmonic grouping, equal-loudness contours calculated from the historical ISO 226:2003 model, phon/sone and SPL ratios, missing fundamental, shifted harmonics and noisy-complex examples.
+- Added opt-in synthesized audio with global volume/stop controls, synchronized spectra and waveforms, 17 original exam-style questions, and L23/L24 topic links. Audio is relative and not a calibrated hearing test.
+- Source alignment: official L23/L24, final study guide, LA23/LA24 and archived Quiz 10 concepts. Module 11 remains pending primary lecture materials.
+
 ## Phase 4 — 2026-12-06 · Module 9 (L21–22)
 
 - [Module 9 · Auditory Brain & Psychophysics](https://wyr186.github.io/speech-hearing-science/module-9.html) — dual-ear ascending pathway, obligatory relays, tonotopy, cortical what/where, corticofugal/MOC/LOC and amplifier feedback.
