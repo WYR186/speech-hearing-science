@@ -2,6 +2,12 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## Phase 4 — 2026-12-06 · Module 9 (L21–22)
+
+- [Module 9 · Auditory Brain & Psychophysics](https://wyr186.github.io/speech-hearing-science/module-9.html) — dual-ear ascending pathway, obligatory relays, tonotopy, cortical what/where, corticofugal/MOC/LOC and amplifier feedback.
+- Three threshold experiments (constant stimuli, limits and adjustment), virtual listener or opt-in relative audio, sensitivity versus bias, Weber/JND and duration demos, ACSLIMA sequence and 14 original exam-style questions.
+- All diagrams/models are schematic; audio is not a calibrated hearing test. Aligned with the official final guide, L21–22, LA21–22 and archived Quiz 9 concepts.
+
 ## Phase 3 — 2026-12-06 · Module 8 (L19–20)
 
 - [Module 8 · Hair Cells & Auditory Codes](https://wyr186.github.io/speech-hearing-science/module-8.html) — six interactive experiments: stereocilia and K⁺/Ca²⁺ transduction, IHC/OHC and prestin feedback, AC/DC receptor potentials, three rate-level fiber types, neural tuning/recruitment/place coding, and phase locking/volley.
