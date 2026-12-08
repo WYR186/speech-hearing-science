@@ -10,6 +10,7 @@ Scope: Modules 6–12 (official final study guide); preserve the current 3D expe
 | 4 | M9 · L21–22 Central Auditory / Psychophysics | Current pathway covers ACSLIMA, bilateral flow and descending relays in part; check obligatory stops, cortex what/where and add threshold detection/discrimination, three psychophysical methods and Weber’s law. | Implemented in site/module-9.html |
 | 5 | M10 · L23–24 Objects, Loudness and Pitch | No dedicated perception station. Add grouping/streaming and equal-loudness curves/phon, SPL–loudness relations, missing fundamental and evidence for place vs temporal coding. | Implemented in site/module-10.html |
 | 6 | M11 · L25–26 Binaural and Speech | Verified Dec 8 supplement: localization/ITD/ILD/duplex theory, HRTF/MAA/cone of confusion, binaural benefits, source-filter/F0/formants, vowel space, lack of invariance, opt-in audio and 20 original questions. | Implemented in site/module-11.html |
-| 7 | M12 · Speech in Noise | Dec 8 supplement contains M12 lecture PDFs and classroom notes, LA27 and final guide; validate and implement SNR, masking, spatial and speaker cues, adult/child differences in next phase. | Planned; supplemental materials located |
+| 7 | M12 · L27 Speech in Noise | SNR calculator and original speech mixer, masking/glimpsing, SRM/HORM and SRT graphs, speech cues, children/adults, 18 original questions. | Implemented in site/module-12.html |
 
 Every phase: map to final guide, cross-check lecture and quiz concepts, use original diagrams and transparent schematic models, retain bilingual navigation and mobile usability, test UI and avoid editing unrelated stages.
+
