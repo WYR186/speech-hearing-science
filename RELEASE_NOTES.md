@@ -2,6 +2,13 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## Phase 6 — 2026-12-08 · Module 11 (L25–26)
+
+- [Module 11 · Binaural Hearing & Speech](https://wyr186.github.io/speech-hearing-science/module-11.html) — stereo ITD/ILD and duplex theory, HRTF/spectral cues, MAA, binaural advantages, source-filter and formant models, vowel space, lack of invariance.
+- Six study sections, opt-in synthesized stereo tones/vowels with volume and stop, 20 original questions with bilingual explanations, L25/L26 links. M5–10 and 3D assets preserved.
+- Revalidated all three ZIPs; official Dec 8 supplement includes L25/L26, verified Quiz 11 and LA25/26; MSO/LSO and numeric models identified as supplemental explanations.
+- Tests: JavaScript syntax, static HTML/anchors, automated interaction model tests (localization symmetry/signs/frequency, HRTF, better-ear SNR, formants, quiz, locale, mocked audio volume/stop). Real-browser console/audio and live deployment not yet verified; manual Pages workflow currently required. Module 12 and comprehensive review remain planned.
+
 ## Phase 5 — 2026-12-06 · Module 10 (L23–24)
 
 - [Module 10 · Auditory Perception](https://wyr186.github.io/speech-hearing-science/module-10.html) — auditory streaming with alternating/galloping tones, frequency/tempo/timbre/spatial cues and harmonic grouping, equal-loudness contours calculated from the historical ISO 226:2003 model, phon/sone and SPL ratios, missing fundamental, shifted harmonics and noisy-complex examples.
