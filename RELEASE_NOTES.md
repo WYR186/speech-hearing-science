@@ -7,7 +7,10 @@
 - [Module 11 · Binaural Hearing & Speech](https://wyr186.github.io/speech-hearing-science/module-11.html) — stereo ITD/ILD and duplex theory, HRTF/spectral cues, MAA, binaural advantages, source-filter and formant models, vowel space, lack of invariance.
 - Six study sections, opt-in synthesized stereo tones/vowels with volume and stop, 20 original questions with bilingual explanations, L25/L26 links. M5–10 and 3D assets preserved.
 - Revalidated all three ZIPs; official Dec 8 supplement includes L25/L26, verified Quiz 11 and LA25/26; MSO/LSO and numeric models identified as supplemental explanations.
-- Tests: JavaScript syntax, static HTML/anchors, automated interaction model tests (localization symmetry/signs/frequency, HRTF, better-ear SNR, formants, quiz, locale, mocked audio volume/stop). Real-browser console/audio and live deployment not yet verified; manual Pages workflow currently required. Module 12 and comprehensive review remain planned.
+- Implementation commit: [`b9ba551`](https://github.com/WYR186/speech-hearing-science/commit/b9ba551f58d918eed1d2e6eb9239213d2efdee3c) (b9ba551f58d918eed1d2e6eb9239213d2efdee3c).
+- Deployment: [Pages run #4](https://github.com/WYR186/speech-hearing-science/actions/runs/48157085673) succeeded for this commit. Live Module 11 URL and both L25/L26 redirects verified in browser; homepage exposes M6–M11 links.
+- Tests passed: JavaScript syntax, HTML/anchors, automated localization symmetry/signs/frequency, HRTF, better-ear SNR, formants, quiz grading (20/20), locale/relative paths, mock Web Audio, and live browser frequency/preset/language switching, zero-volume audio start/stop, quiz grading, and console error check (none observed).
+- Remaining: actual headphone localization accuracy is not measured; no calibrated diagnostic claims. Full M12 and comprehensive final review are next. The Pages workflow remains manually triggered.
 
 ## Phase 5 — 2026-12-06 · Module 10 (L23–24)
 
