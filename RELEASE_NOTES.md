@@ -2,6 +2,14 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## Visual upgrade — 2026-12-08 · Module 7
+
+- [Module 7 · Neurons Review Lab (live)](https://wyr186.github.io/speech-hearing-science/module-7.html?lang=mixed#l17) now includes an original full-width WebGL 3D multipolar neuron with organic branching, shaded soma, visible nucleus in cutaway mode, layered myelin, nodes of Ranvier, axon terminal arbor and neighboring dendrite.
+- Drag or use arrow keys to rotate; zoom, anatomy selection, bilingual labels, play/pause, adjustable speed and scrub through input, integration, propagation, terminal arrival and transmitter release. Browser fallback retained.
+- Redesigned continuous/saltatory conduction, smooth AP graph and chemical synapse illustrations; added playback controls while preserving existing step controls, diffusion, quiz and lesson content. The model is a generalized teaching schematic, not a literal auditory ganglion cell or quantitative simulation.
+- Implementation commit [`4194cdb`](https://github.com/WYR186/speech-hearing-science/commit/4194cdba4ec93773f096076c6855e7fb783cab49); [Pages run #7](https://github.com/WYR186/speech-hearing-science/actions/runs/48185720143) completed successfully.
+- Tests: JS syntax, unique IDs, finite geometry, simulated rendering/phase controls, threshold and Ca²⁺ block; live WebGL screenshot visually verified, cutaway/label visibility, timeline seek, playback/pause, keyboard rotation, reset, AP and conduction step, synaptic block; no console errors observed. Other modules and 3D ear unchanged.
+
 ## Phase 7 — 2026-12-08 · Module 12 (L27)
 
 - **Live website:** [Journey Through the Ear](https://wyr186.github.io/speech-hearing-science/) · [Module 12 · Speech Recognition in Noise](https://wyr186.github.io/speech-hearing-science/module-12.html) · [Lesson 27](https://wyr186.github.io/speech-hearing-science/topics/l27.html).
