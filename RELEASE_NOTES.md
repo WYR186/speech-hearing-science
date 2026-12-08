@@ -10,7 +10,7 @@
 - Implementation commit: [`b9ba551`](https://github.com/WYR186/speech-hearing-science/commit/b9ba551f58d918eed1d2e6eb9239213d2efdee3c) (b9ba551f58d918eed1d2e6eb9239213d2efdee3c).
 - Deployment: [Pages run #4](https://github.com/WYR186/speech-hearing-science/actions/runs/48157085673) succeeded for this commit. Live Module 11 URL and both L25/L26 redirects verified in browser; homepage exposes M6–M11 links.
 - Tests passed: JavaScript syntax, HTML/anchors, automated localization symmetry/signs/frequency, HRTF, better-ear SNR, formants, quiz grading (20/20), locale/relative paths, mock Web Audio, and live browser frequency/preset/language switching, zero-volume audio start/stop, quiz grading, and console error check (none observed).
-- Link audit found missing pre-existing L15/L16 redirect pages; added redirects to the existing Module 6 sections without changing its content. All M6–M11 lab pages and L15–L26 topic targets exist.
+- Link audit found missing pre-existing L15/L16 redirect pages; added redirects to the existing Module 6 sections without changing its content. All M6–M11 lab pages and L15–L26 topic targets exist. [Pages run #5](https://github.com/WYR186/speech-hearing-science/actions/runs/48157515899) succeeded for link-repair commit `b926490ab55d733c397b9c7d0a873b582ceeb5b2`; L15 and L16 redirects confirmed live with language and anchor preserved.
 - Remaining: actual headphone localization accuracy is not measured; no calibrated diagnostic claims. Full M12 and comprehensive final review are next. The Pages workflow remains manually triggered.
 
 ## Phase 5 — 2026-12-06 · Module 10 (L23–24)
