@@ -2,6 +2,13 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## Module 7 refinement — 2026-12-08
+
+- [Live volumetric neuron](https://wyr186.github.io/speech-hearing-science/module-7.html?lang=mixed&v=d7d8-0ef7#l17): replaced near-planar dendrites with 14 spatially oriented primary branches and irregular, tapered secondary and tertiary branches. Rebuilt terminal boutons and neighboring dendrite in 3D; added oblique, front, top, and back camera presets and unrestricted orbit. Cutaway faces the current camera.
+- Default-on Signal X-ray draws gold activity markers and fading trails above the tissue depth buffer, including during pause and seek; added node activation rings and distinct synaptic particles. Optical overlay is schematic, not literal individual-ion travel.
+- Commits: [`d7d8f39`](https://github.com/WYR186/speech-hearing-science/commit/d7d8f39d64ba9592733ff10a4eb093098355de50) (signal overlay), [`0ef7e53`](https://github.com/WYR186/speech-hearing-science/commit/0ef7e5347d1f2b8b145d63403bd27af6863f6820) (volumetric anatomy). [Pages run #8](https://github.com/WYR186/speech-hearing-science/actions/runs/48186494635) and [run #9](https://github.com/WYR186/speech-hearing-science/actions/runs/48186897806) succeeded.
+- Tests: JS syntax, unique IDs, finite procedural geometry, signal overlays and toggle, preserved AP/conduction/synapse behavior. Visually verified oblique and top views and a paused 50% signal; back view, 60% seek, X-ray toggle, synaptic endpoint and reset verified on the live page with no console errors. Model remains an original generalized multipolar teaching illustration, not a reconstructed auditory neuron.
+
 ## Visual upgrade — 2026-12-08 · Module 7
 
 - [Module 7 · Neurons Review Lab (live)](https://wyr186.github.io/speech-hearing-science/module-7.html?lang=mixed#l17) now includes an original full-width WebGL 3D multipolar neuron with organic branching, shaded soma, visible nucleus in cutaway mode, layered myelin, nodes of Ranvier, axon terminal arbor and neighboring dendrite.
