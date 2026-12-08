@@ -2,6 +2,16 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## Phase 7 — 2026-12-08 · Module 12 (L27)
+
+- **Live website:** [Journey Through the Ear](https://wyr186.github.io/speech-hearing-science/) · [Module 12 · Speech Recognition in Noise](https://wyr186.github.io/speech-hearing-science/module-12.html) · [Lesson 27](https://wyr186.github.io/speech-hearing-science/topics/l27.html).
+- Seven bilingual review sections: SNR calculator; adjustable digital SNR real synthetic speech mixer (three original target sentences; steady/fluctuating noise and same/different-voice competing speech); energetic/informational masking and glimpsing; spatial release (SRM), head-orientation release (HORM), EHF and illustrative SRT curves; cocktail-party cues; children/adults; 18 original explained questions.
+- Verified the Dec 8 supplementary ZIP CRC and aligned with L27 lecture, ASHA symposium lecture, class review notes, LA27 and official final study guide. No private coursework, quiz screenshots or recordings published. Quiz 12 not independently verified; questions are original. All models illustrative, not diagnostic; audio opt-in, default 15% gain control, stop and shared peak scaling.
+- Implementation commit: [`fc12c89`](https://github.com/WYR186/speech-hearing-science/commit/fc12c899a725d3d87ed8675698bba155ed4342c8) (fc12c899a725d3d87ed8675698bba155ed4342c8).
+- Deployment: [Pages run #6](https://github.com/WYR186/speech-hearing-science/actions/runs/48172704722) completed successfully for this commit; live Module 12 and L27 language-preserving redirect verified.
+- Tests passed: JavaScript syntax, unique IDs/anchors, numerical SNR invariance, frequency/angle model, SRT 50% criterion, RMS normalization and peak limiting, all 18 correct quiz responses, language/navigation, five MP3 streams. Live browser verified equal-level adjustment, same-voice speech playback at zero volume, Stop, Chinese mode, quiz grading, and no console errors. Homepage shows M6–M12 links. Existing M5–11 pages and 3D assets unchanged.
+- Remaining: comprehensive final-exam review (M6–12) and 50-question mock exam intentionally deferred to next phase. Numeric model outputs and speech clips are not clinical or measured research data; mobile hardware audio and calibrated SPL not tested.
+
 ## Phase 6 — 2026-12-08 · Module 11 (L25–26)
 
 - [Module 11 · Binaural Hearing & Speech](https://wyr186.github.io/speech-hearing-science/module-11.html) — stereo ITD/ILD and duplex theory, HRTF/spectral cues, MAA, binaural advantages, source-filter and formant models, vowel space, lack of invariance.
