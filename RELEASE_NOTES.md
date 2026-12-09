@@ -5,7 +5,7 @@
 ## Continuous cochlea-to-Corti zoom — 2026-12-08
 
 - [Live cochlea](https://wyr186.github.io/speech-hearing-science/index.html?lang=mixed&stage=cochlea): direct rail clicks and the contextual Organ of Corti entry now target the selected-frequency location along the basilar membrane (within scala media), highlight the local cross-section, and zoom toward an embedded, scaled copy of the existing Corti model. The surrounding cochlear context fades as the model reaches the matched camera pose. Reduced-motion and 2D modes retain instant navigation.
-- Commits: [`c3dedd3`](https://github.com/WYR186/speech-hearing-science/commit/c3dedd33978ac8a826f4217e155f9c48a43124e9) and [`d23bcc4`](https://github.com/WYR186/speech-hearing-science/commit/d23bcc4ecffff3768e89c8b0ff3fdea6efb8df3e). JavaScript syntax passed; live transition verification pending manual deployment.
+- Commits: [`c3dedd3`](https://github.com/WYR186/speech-hearing-science/commit/c3dedd33978ac8a826f4217e155f9c48a43124e9) and [`d23bcc4`](https://github.com/WYR186/speech-hearing-science/commit/d23bcc4ecffff3768e89c8b0ff3fdea6efb8df3e). JavaScript syntax passed; [Pages run #11](https://github.com/WYR186/speech-hearing-science/actions/runs/48192631749) published the transition. Live rail click verified the highlighted section, embedded model, final Corti scene, and no console errors. Corrected the contextual navigation layout to remain inside the scrollable panel in [`11161d6`](https://github.com/WYR186/speech-hearing-science/commit/11161d65f5d63a3f65a163d4ce24f9bcba35dc82).
 
 ## Module 8 · 3D microscopy & cochlear bridge — 2026-12-08
 
