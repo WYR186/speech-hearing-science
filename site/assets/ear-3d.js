@@ -4232,9 +4232,13 @@ mountCorti(corti){
   const localExtra=Object.fromEntries(Object.entries(corti.extra).map(([k,v])=>[k,v.clone()]));
   const localPoses=JSON.parse(JSON.stringify(corti.poses));
   const original=corti.scene;
+  const macroSurfaces=[[T,.3],[E,.3],[_,.38],[S,.08],[L,.5]];
+  const microParticles=[];
+  const initialDefault=localPoses.default;initialDefault.pos=initialDefault.pos.map((v,j)=>initialDefault.target[j]+(v-initialDefault.target[j])*1.14);
   for(const child of [...original.children])if(!child.isLight&&!child.isCamera)group.add(child);
   // Use the continuous cochlear basilar membrane and osseous spiral lamina, not duplicate local plates.
   group.traverse(node=>{if(node.isMesh&&["basilar-membrane","spiral-lamina"].includes(node.userData.structure)){node.visible=false;node.userData.pickable=false}});
+  group.traverse(node=>{if(node.isPoints)microParticles.push([node,node.material.size])});
   i.add(group);corti.scene=i;
   const rowIndices=Array.from({length:Math.floor((w-4)/2)+1},(_,n)=>2+n*2);
   const ihcRows=new Yn(new Yt(1,12,8),ut("#8cafd9",{roughness:.47,clearcoat:.25}),rowIndices.length);
@@ -4266,8 +4270,12 @@ mountCorti(corti){
   function sync(dt,sim,frameDt){
     detailBlend=jt(detailBlend+(isDetail?1:-1)*Math.max(frameDt||0,0)*2,0,1);
     const F=frameAt(index),origin=f(index,F.radial,.012,new C);
+    for(const [mat,opacity] of macroSurfaces){let next=opacity*(1-.94*detailBlend);mat.opacity=next;if(mat.userData.base)mat.userData.base.opacity=next}
+    for(const guideMesh of [We,et,ae,_e,ge]){guideMesh.material.opacity=1-detailBlend;guideMesh.visible=guideMesh.visible&&detailBlend<.995}
+    We.visible=ae.visible=detailBlend<.995;et.visible=_e.visible=!!t.prevFreq&&detailBlend<.995;ge.visible=t.fixedPlace!=null&&detailBlend<.995;
     group.position.copy(origin);group.position.y+=surface(index,F.radial);group.rotation.y=F.angle;group.scale.setScalar(F.size);group.updateMatrixWorld(true);
     localUpdate(dt,sim,frameDt);
+    for(const [node,size] of microParticles){node.material.size=size*F.size;node.visible=node.visible&&detailBlend>.15}
     for(const [key,value] of Object.entries(localAnchors)){corti.anchors[key].copy(group.localToWorld(value.clone()))}
     for(const [key,value] of Object.entries(localExtra)){corti.extra[key].copy(group.localToWorld(value.clone()))}
     // Camera targets are fixed in the tissue frame, not displaced by the exaggerated travelling wave.
