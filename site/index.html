@@ -11,7 +11,7 @@
   <script defer src="assets/ear-3d.js?v=c3dedd3"></script>
   <style>@media(max-width:600px){.e3-top{flex-wrap:wrap}.e3-tools{flex-wrap:wrap;min-width:0;justify-content:flex-end}.e3-top .e3-title{flex:1 1 auto}}</style>
 <style>
-.e3-bridge{display:none;margin:.65rem .85rem 0;padding:.85rem 1rem;border:1px solid #49776b;border-radius:13px;background:linear-gradient(135deg,#193c34,#142c29);color:#e5f6ee}
+.e3-bridge{display:none;margin:0 0 .95rem;padding:.85rem 1rem;border:1px solid #49776b;border-radius:13px;background:linear-gradient(135deg,#193c34,#142c29);color:#e5f6ee}
 body[data-station="cochlea"] .e3-bridge,body[data-station="hair-cells"] .e3-bridge{display:block}.e3-bridge h2{font-size:1rem;margin:.25rem 0}.e3-bridge p{font-size:.8rem;line-height:1.45;color:#b6d2c9;margin:.25rem 0 .65rem}.e3-bridge .eyebrow{font-size:.65rem;color:#85dec8;letter-spacing:.09em}.e3-bridge a{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.62rem .75rem;border-radius:8px;background:#7fe3c8;color:#102821;font-weight:700;text-decoration:none;font-size:.85rem}.e3-bridge a+a{margin-top:.35rem;background:transparent;border:1px solid #4c756a;color:#b7e9d8}.e3-bridge a:focus-visible{outline:2px solid #ffcf7a;outline-offset:3px}.e3-bridge .cochlea-only{display:none}body[data-station="cochlea"] .e3-bridge .cochlea-only{display:flex}
 </style></head>
 <body class="ear3d-page">
@@ -104,6 +104,7 @@ body[data-station="cochlea"] .e3-bridge,body[data-station="hair-cells"] .e3-brid
         <button type="button" role="tab" data-tab="explore" aria-selected="false" aria-controls="tab-explore" tabindex="-1"><span class="en-only">Explore</span><span class="cn-only">探索</span></button>
         <button type="button" role="tab" data-tab="figures" aria-selected="false" aria-controls="tab-figures" tabindex="-1"><span class="en-only">Further reading</span><span class="cn-only">延伸阅读</span></button>
       </div>
+      <div class="e3-panel-body">
       <section class="e3-bridge" aria-label="Continue into Module 8">
         <div class="eyebrow">COCHLEA → MODULE 8 · L19</div>
         <h2><span class="en-only">Inside the Organ of Corti</span><span class="cn-only">深入柯蒂氏器</span></h2>
@@ -111,7 +112,6 @@ body[data-station="cochlea"] .e3-bridge,body[data-station="hair-cells"] .e3-brid
         <a id="cochlea-m8" href="module-8.html?lang=mixed&amp;from=cochlea#l19"><span><span class="en-only">Enter M8 · Hair cell lab</span><span class="cn-only">进入 M8 · 毛细胞实验</span></span><span aria-hidden="true">↗</span></a>
         <a class="cochlea-only" id="cochlea-corti" data-go="hair-cells" href="index.html?lang=mixed&amp;stage=hair-cells"><span><span class="en-only">Explore the 3D Organ of Corti</span><span class="cn-only">先放大 3D 柯蒂氏器</span></span><span aria-hidden="true">→</span></a>
       </section>
-      <div class="e3-panel-body">
         <div id="tab-learn" role="tabpanel"></div>
         <div id="tab-explore" role="tabpanel" hidden></div>
         <div id="tab-figures" role="tabpanel" hidden></div>
