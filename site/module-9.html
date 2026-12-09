@@ -5,6 +5,22 @@
 <meta name="theme-color" content="#0f2420"><title>Module 9 · Auditory Brain &amp; Psychophysics | Journey Through the Ear</title>
 <style>
 :root{color-scheme:dark;--bg:#0f2420;--surface:#18352e;--line:#34574c;--text:#e2efe9;--muted:#aac4ba;--mint:#7fe3c8;--blue:#7fd6ff;--gold:#ffcf7a;--purple:#c6a8ff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,sans-serif}a{color:var(--mint)}header,main{max-width:1160px;margin:auto;padding:1rem 1.2rem}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}header a{text-decoration:none;font-weight:700}main{padding-bottom:4rem}h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;margin:.35rem 0}h2{font-size:1.4rem;margin:.3rem 0 .65rem}h3{font-size:1.06rem;margin:.6rem 0}p{margin:.4rem 0 .85rem}small,.muted,.cn{color:var(--muted)}html[data-lang=en] .cn,html[data-lang=cn] .en{display:none}html[data-lang=cn] .cn{color:inherit}.eyebrow{font-size:.75rem;letter-spacing:.12em;color:var(--mint);font-weight:750;text-transform:uppercase}.pill{display:inline-block;border:1px solid var(--line);border-radius:100px;padding:.15rem .65rem;font-size:.78rem;color:var(--mint)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:1.2rem;margin:1rem 0;min-width:0}nav.quick,.controls,.buttons{display:flex;gap:.55rem;align-items:center;flex-wrap:wrap;margin:.8rem 0}nav.quick{gap:.8rem}nav.quick a{font-size:.88rem;text-decoration:none;background:#1e3d34;border:1px solid var(--line);border-radius:99px;padding:.35rem .7rem}button,select,input{font:inherit}button,select{border:1px solid var(--line);background:#213e35;color:var(--text);border-radius:9px;padding:.54rem .75rem;cursor:pointer}button[aria-pressed=true],button.primary{background:var(--mint);color:var(--bg);border-color:var(--mint);font-weight:650}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}input[type=range]{width:100%;accent-color:var(--mint)}input[type=checkbox],input[type=radio]{accent-color:var(--mint)}.controls label{flex:1 1 140px;min-width:0}.chart{background:#0c201b;border:1px solid var(--line);border-radius:12px;overflow:hidden;padding:.45rem}.chart svg{display:block;width:100%;height:auto}svg text{fill:var(--muted);font:11px system-ui,sans-serif}.callout{border-left:3px solid var(--mint);border-radius:0 8px 8px 0;padding:.7rem .85rem;background:#102a23;margin:.75rem 0}.result{color:var(--gold);min-height:1.5em;font-weight:650}.readout{font-size:1.4rem;color:var(--gold);font-weight:700}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{padding:.5rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}th{color:var(--mint)}fieldset{margin:.7rem 0;padding:.8rem;border:1px solid var(--line);border-radius:10px}legend{font-weight:650}fieldset label{display:block;margin:.45rem 0}.source{font-size:.78rem;color:var(--muted)}.node{cursor:pointer}.node rect{fill:#17372e;stroke:#53776a;stroke-width:1.5}.node.highlight rect{stroke:var(--mint);stroke-width:2;fill:#265b4d}.node.selected rect{stroke:var(--gold);stroke-width:3}.node.required rect{stroke:var(--gold);stroke-dasharray:5 3}.node text{fill:var(--text);font-size:12px;pointer-events:none}.edge{stroke:#52766a;stroke-width:1.5;fill:none;opacity:.45}.edge.active{stroke:var(--mint);stroke-width:2.5;opacity:1}.edge.cross.active{stroke:var(--blue)}.legend{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted)}.dot{display:inline-block;width:.75rem;height:.75rem;border-radius:50%;margin-right:.3rem}section{scroll-margin-top:1rem}.metric{background:#102a23;border:1px solid var(--line);border-radius:10px;padding:.65rem}.metric b{display:block;font-size:1.3rem;color:var(--gold)}.big-number{font-variant-numeric:tabular-nums}.flexlabel{display:flex;justify-content:space-between;gap:1rem}.quiz-feedback{color:var(--gold);font-size:.9rem}.correct{color:var(--mint)}.wrong{color:var(--gold)}.order-list{display:grid;gap:.4rem}.order-item{display:flex;align-items:center;gap:.5rem;justify-content:space-between;background:#102a23;border-radius:8px;padding:.4rem .65rem}.order-item span{flex:1}.order-item button{padding:.2rem .6rem}.two-metrics{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}details{border-top:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:650}.quiz-check{font-size:.8rem;color:var(--muted)}@media(max-width:760px){.grid{grid-template-columns:1fr}header,main{padding-inline:.8rem}.card{padding:.85rem}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+/* Standalone volumetric auditory pathway viewer. */
+.path3d-shell{border:1px solid var(--line);border-radius:14px;background:#0c201b;overflow:hidden;margin:.3rem 0 1.1rem}
+.path3d-head{display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap;padding:.8rem .95rem;border-bottom:1px solid var(--line)}
+.path3d-head strong{font-size:1.06rem}.path3d-head .eyebrow{font-size:.68rem}
+.path3d-viewport{position:relative;isolation:isolate;background:#091a19}
+.path3d-viewport canvas{display:block;width:100%;height:clamp(330px,50vw,570px);touch-action:none;cursor:grab;outline-offset:-3px}
+.path3d-viewport canvas.dragging{cursor:grabbing}
+.path3d-hud{position:absolute;left:.7rem;top:.65rem;pointer-events:none;max-width:80%;padding:.4rem .65rem;background:#102a23e8;border:1px solid #36574c;color:#e2efe9;border-radius:8px;font-size:.72rem;line-height:1.35}
+.path3d-hud b{display:block;color:var(--gold);font-size:.88rem}
+.path3d-actions{padding:.75rem .95rem;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.path3d-actions button{padding:.45rem .65rem;font-size:.84rem}
+.path3d-actions label{display:flex;align-items:center;gap:.32rem;font-size:.8rem;color:var(--muted);white-space:nowrap}
+.path3d-caption{border-top:1px solid #34574c;padding:.65rem .95rem;margin:0;font-size:.78rem;color:var(--muted)}
+.path3d-caption a{color:var(--mint)}
+@media(max-width:600px){.path3d-viewport canvas{height:370px}.path3d-actions{gap:.38rem;padding:.65rem}.path3d-actions button{font-size:.76rem;padding:.4rem}.path3d-hud{font-size:.67rem}}
+
 </style></head>
 <body>
 <header><a id="back" href="index.html?lang=mixed&amp;stage=pathway">← Journey Through the Ear · 3D</a><div class="buttons" aria-label="Language"><button data-lang="en">EN</button><button data-lang="mixed">EN + 中</button><button data-lang="cn">中文</button></div></header>
@@ -15,12 +31,34 @@
 <nav class="quick"><a href="#pathway">01 Pathway / 通路</a><a href="#feedback">02 Feedback / 反馈</a><a href="#threshold">03 Threshold / 阈值</a><a href="#bias">04 Bias / 偏差</a><a href="#weber">05 Weber / 韦伯定律</a><a href="#quiz">06 Quiz / 自测</a></nav>
 
 <section class="card" id="pathway"><span class="pill">01 · L21 · Central auditory nervous system</span><h2>Ascending auditory pathway <span class="cn">｜上行听觉通路</span></h2>
+<div class="buttons" id="earChoice" aria-label="Input ear / 输入耳"><button data-ear="L">Left / 左耳</button><button data-ear="R">Right / 右耳</button><button data-ear="both" aria-pressed="true">Both / 双耳</button></div>
+<div class="buttons" aria-label="Relay navigation"><button id="stepPath">Next relay / 下一站</button><button id="replayPath">Replay / 重播</button><button id="allPath">Show all / 全部</button><button id="required" aria-pressed="false">Obligatory relays / 必经站</button></div>
+<p class="result" id="pathStatus" aria-live="polite"></p>
+<div class="path3d-shell" id="path3dShell">
+ <div class="path3d-head"><div><div class="eyebrow">3D ANATOMY · SPATIAL AUDITORY PATHWAY</div><strong><span class="en">From both cochleae to the auditory cortex</span><span class="cn">从双侧耳蜗到听觉皮层</span></strong></div><span class="pill"><span class="en">Original teaching schematic</span><span class="cn">原创教学示意</span></span></div>
+ <div class="path3d-viewport">
+  <canvas id="path3dCanvas" tabindex="0" aria-label="Interactive 3D auditory pathway. Drag or arrow keys rotate; plus and minus zoom; Home returns to overview. Use the relay map below to select stations."><span class="en">3D view unavailable. Use the accessible relay map below.</span><span class="cn">三维视图不可用，请使用下方通路图。</span></canvas>
+  <div class="path3d-hud" aria-hidden="true"><span class="en">ANATOMICAL POSITION</span><span class="cn">解剖位置</span><b id="path3dLocation">Overview / 全景</b><span class="en">Drag to orbit · scroll to zoom</span><span class="cn">拖动旋转 · 滚轮缩放</span></div>
+ </div>
+ <div class="path3d-actions">
+  <button id="path3dOverview"><span class="en">Overview</span><span class="cn">全景</span></button>
+  <button id="path3dAnterior"><span class="en">Anterior</span><span class="cn">前面观</span></button>
+  <button id="path3dPosterior"><span class="en">Posterior</span><span class="cn">后面观</span></button>
+  <button id="path3dZoomIn" aria-label="Zoom in / 放大">＋</button><button id="path3dZoomOut" aria-label="Zoom out / 缩小">−</button>
+  <button id="path3dPrev"><span class="en">Previous relay</span><span class="cn">上一站</span></button>
+  <button id="path3dTour" aria-pressed="false"><span class="en">Play tour</span><span class="cn">播放通路</span></button>
+  <label><input id="path3dFollow" type="checkbox" checked><span class="en">Follow relay</span><span class="cn">跟随中继</span></label>
+  <label><input id="path3dTissue" type="checkbox" checked><span class="en">Show translucent tissue</span><span class="cn">显示透明组织</span></label>
+  <label><input id="path3dMotion" type="checkbox" checked><span class="en">Signal animation</span><span class="cn">信号动画</span></label>
+ </div>
+ <p class="path3d-caption"><span class="en">Left / right labels indicate the patient's sides. The cochlea, CN, SOC, LL, IC, MGB and Heschl's gyrus are placed in a single 3D coordinate frame; fibers and nuclei are simplified, not an MRI segmentation. Signal dots illustrate major projections, not individual axons or measured conduction timing. </span><span class="cn">左右是人体自身左右。耳蜗、耳蜗核、上橄榄复合体、外侧丘系、下丘、内侧膝状体及 Heschl 回位于同一三维坐标系；组织与通路经简化，并非 MRI 分割。光点仅示意主要投射，不代表真实单个轴突或实测传播速度。</span> <a href="https://www.ncbi.nlm.nih.gov/books/NBK532311/" target="_blank" rel="noopener noreferrer">Anatomy reference / 解剖参考 ↗</a></p>
+</div>
+
 <div class="grid"><div>
-<div class="buttons" id="earChoice" aria-label="Input ear"><button data-ear="L">Left / 左耳</button><button data-ear="R">Right / 右耳</button><button data-ear="both" aria-pressed="true">Both / 双耳</button></div>
+
 <div class="chart"><svg id="pathGraph" viewBox="0 0 450 500" role="img" aria-label="Bilateral ascending pathway, showing ipsilateral cochlear nucleus and bilateral brainstem projections"></svg></div>
 <div class="legend"><span><i class="dot" style="background:var(--mint)"></i>Active / 激活</span><span><i class="dot" style="background:var(--blue)"></i>Crossed / 交叉</span><span><i class="dot" style="background:var(--gold)"></i>Selected / 选中</span></div>
-<div class="buttons"><button id="stepPath">Next relay / 下一站</button><button id="replayPath">Replay / 重播</button><button id="allPath">Show all / 全部</button><button id="required" aria-pressed="false">Obligatory relays / 必经站</button></div>
-<p class="result" id="pathStatus" aria-live="polite"></p>
+
 <p class="source">Schematic major projections, not an exhaustive anatomical wiring diagram. LL includes a tract and associated nuclei; a drawn direct route represents an illustrative bypass of an optional synapse. / 主要连接示意，非完整纤维图。</p></div>
 <div><div class="callout" id="nodeInfo" aria-live="polite"></div>
 <div class="tablewrap"><table><thead><tr><th>ACSLIMA</th><th>Role / 功能</th></tr></thead><tbody id="pathTable"></tbody></table></div>
@@ -105,17 +143,240 @@ for(const side of ['L','R']){
 }
 function nodeOn(side,i){return step>=i&&(i<=1?(ear==='both'||ear===side):true)}
 function edgeOn(a,i,b,j){return step>=j&&nodeOn(a,i)&&nodeOn(b,j)}
-function pathRender(){
+// Anatomical coordinates: +X patient's left, +Y superior, +Z anterior.
+// All dimensions are normalized schematic units. No image assets or remote code.
+function createPath3D(){
+ const canvas=$('path3dCanvas'), ctx=canvas.getContext('2d');
+ if(!ctx){$('path3dShell').hidden=true;return {sync(){},refresh(){},stop(){}}}
+ const PI=Math.PI, V=(x,y,z)=>[x,y,z], add=(a,b)=>a.map((v,i)=>v+b[i]), sub=(a,b)=>a.map((v,i)=>v-b[i]), mul=(a,s)=>a.map(v=>v*s), dot=(a,b)=>a.reduce((v,x,i)=>v+x*b[i],0), cross=(a,b)=>V(a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]), norm=a=>mul(a,1/(Math.hypot(...a)||1)), clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t), sideSign=s=>s==='L'?1:-1;
+ const places=['Temporal bone / 颞骨','Pontomedullary junction / 脑桥延髓交界','Caudal pons / 尾侧脑桥','Lateral brainstem / 脑干外侧','Dorsal midbrain / 中脑背侧','Posterior thalamus / 丘脑后部','Superior temporal plane / 颞叶上平面'];
+ const anchors={L:[],R:[]};
+ for(const s of ['L','R']){
+  const sign=sideSign(s);
+  anchors[s]=[V(2.05,-1.33,.08),V(.75,-.95,-.06),V(.43,-.52,.5),V(.79,.12,-.03),V(.43,.77,-.85),V(.9,1.55,-.92),V(2.03,1.38,-.12)].map(([x,y,z])=>V(x*sign,y,z));
+ }
+ const cochleaEnd=s=>V(3.05*sideSign(s),-1.36,.12);
+ const meshes=[], lines=[], routes=[], folds=[];
+ const rgb=(r,g,b,a)=>'rgba('+Math.round(r)+','+Math.round(g)+','+Math.round(b)+','+a+')';
+ function ellipsoid(c,r,color,a,rows=15,cols=27,ridge=0,grooves=0){
+  const surface=(theta,phi)=>{let st=Math.sin(theta),ct=Math.cos(theta),rad=1+ridge*(.53*Math.sin(11*phi+3*Math.sin(theta*5))*Math.sin(theta*7)+.31*Math.cos(19*phi-13*theta)+.16*Math.sin(8*theta+5*phi))*st;return add(c,V(rad*r[0]*st*Math.cos(phi),ct*r[1],rad*r[2]*st*Math.sin(phi)))};
+  const vertices=[],faces=[];
+  for(let i=0;i<=rows;i++){
+   let theta=i*PI/rows;
+   for(let j=0;j<cols;j++)vertices.push(surface(theta,j*2*PI/cols));
+  }
+  for(let i=0;i<rows;i++)for(let j=0;j<cols;j++){
+   let a=i*cols+j,b=i*cols+(j+1)%cols,d=a+cols,e=b+cols;
+   if(i>0)faces.push([a,d,b]);if(i<rows-1)faces.push([b,d,e]);
+  }
+  for(const face of faces){
+   const p=face.map(i=>vertices[i]),center=mul(p.reduce(add,V(0,0,0)),1/3);
+   let n=norm(cross(sub(p[1],p[0]),sub(p[2],p[0])));if(dot(n,sub(center,c))<0)n=mul(n,-1);
+   meshes.push({p,n,center,color,a});
+  }
+  // Sculpted cortical sulci are anchored to the same parametric tissue surface.
+  for(let k=0;k<grooves;k++){
+   const samples=[];
+   for(let j=0;j<=128;j++){
+    let phi=j/128*PI*2,theta=.32+(k+1)*(PI-.64)/(grooves+1)+.09*Math.sin(5*phi+k*1.8)+.038*Math.sin(11*phi+k);
+    let point=surface(theta,phi),normal=norm(point.map((v,i)=>(v-c[i])/(r[i]*r[i])));
+    samples.push({p:add(point,mul(normal,.015)),n:normal});
+   }
+   folds.push(samples);
+  }
+ }
+ function curve(points,steps=48){
+  let out=[];for(let j=0;j<=steps;j++){
+   let t=j/steps*(points.length-1),i=Math.min(points.length-2,Math.floor(t)),u=t-i;
+   let p0=points[Math.max(0,i-1)],p1=points[i],p2=points[i+1],p3=points[Math.min(points.length-1,i+2)];
+   out.push(p1.map((v,k)=>.5*((2*v)+(-p0[k]+p2[k])*u+(2*p0[k]-5*v+4*p2[k]-p3[k])*u*u+(-p0[k]+3*v-3*p2[k]+p3[k])*u*u*u)));
+  }return out;
+ }
+ // Rounded lobes provide a continuous brain/brainstem/cerebellum context.
+ for(const s of ['L','R']){
+  let k=sideSign(s);
+  ellipsoid(V(1.21*k,2.18,-.27),V(1.37,1.64,2.05),[157,190,185],.19,28,48,.10,8);
+  ellipsoid(V(1.84*k,1.12,.13),V(.92,.75,1.64),[130,178,176],.19,20,38,.09,4);
+  ellipsoid(V(.58*k,1.44,-.52),V(.55,.57,.73),[173,164,194],.18,13,24,.02); // Thalamus.
+  ellipsoid(V(.82*k,-.25,-1.5),V(.92,.68,.97),[155,190,183],.20,22,40,.08,10); // Cerebellum.
+  const center=V(3.1*k,-1.36,.12),spiral=[];ellipsoid(V(3.06*k,-1.28,.03),V(.62,.55,.76),[189,172,141],.13,16,28,.025); // Petrous temporal bone context.
+  for(let j=0;j<=96;j++){
+   const t=j/96*PI*5.2,r=.31*(1-.85*j/96);
+   spiral.push(add(center,V(k*r*Math.cos(t),r*Math.sin(t),.14*j/96)));
+  }
+  lines.push({p:spiral,color:'#e3c39e',type:'cochlea',side:s,width:7});
+  const inlet=spiral[0];lines.push({p:curve([inlet,cochleaEnd(s),V(2.58*k,-1.27,.11),anchors[s][0]],24),type:'inlet',side:s,width:4});
+ }
+ ellipsoid(V(0,.69,-.31),V(.69,.8,.78),[167,198,187],.19,15,28);
+ ellipsoid(V(0,-.39,.17),V(.83,.69,.82),[181,193,170],.21,16,29); // Pons.
+ ellipsoid(V(0,-1.28,-.03),V(.48,.85,.52),[179,194,183],.19,16,26); // Medulla.
+ ellipsoid(V(0,-2.01,-.1),V(.28,.45,.29),[179,194,183],.15,13,20); // Upper cord.
+ const seen=new Set();
+ for(const e of edgeData){
+  const [a,i,b,j,crossed]=e,key=e.slice(0,4).join(':');if(seen.has(key))continue;seen.add(key);
+  const start=anchors[a][i],end=anchors[b][j],k=sideSign(a);
+  let middle;
+  if(i===0)middle=[V(1.45*k,-1.27,.06),V(.98*k,-1.05,-.04)];
+  else if(i===1&&j===2)middle=crossed?[V(.32*k,-.76,.35),V(-.13*k,-.68,.41)]:[V(.67*k,-.75,.24)];
+  else if(i===1&&j===3)middle=crossed?[V(0,-.68,.28),V(-.68*k,-.38,.12)]:[V(.82*k,-.45,.03)];
+  else if(i===2&&j===3)middle=[V(.73*k,-.25,.25)];
+  else if(i===2&&j===4)middle=crossed?[V(.48*k,.15,-.15),V(0,.52,-.51),V(-.27*k,.69,-.75)]:[V(.65*k,.25,-.15)];
+  else if(i===3)middle=[V(.74*k,.43,-.41)];
+  else if(i===4)middle=[V(.61*k,.98,-.94),V(.74*k,1.29,-.99)];
+  else if(i===5)middle=[V(1.15*k,1.68,-.69),V(1.73*k,1.57,-.27)];
+  else middle=[mix(start,end,.5)];
+  routes.push({a,i,b,j,crossed,p:curve([start,...middle,end]),phase:routes.length*.157});
+ }
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ if(reduced.matches)$('path3dMotion').checked=false;
+ const base={yaw:-.22,pitch:.13,dist:13.3,target:V(0,.68,-.2)};
+ let camera={...base,target:[...base.target]},destination=null,tweenStart=0,tweenFrom=null,dirty=true,last=0,active=true,tour=false,tourAt=0,lastState=null,hits=[],drag=null;
+ let W=0,H=0,DPR=1,cacheKey='';const tissueCanvas=document.createElement('canvas'),tc=tissueCanvas.getContext('2d');
+ function resize(){let w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;DPR=Math.min(2,devicePixelRatio||1);W=w;H=h;canvas.width=Math.round(w*DPR);canvas.height=Math.round(h*DPR);ctx.setTransform(DPR,0,0,DPR,0,0);tissueCanvas.width=canvas.width;tissueCanvas.height=canvas.height;tc.setTransform(DPR,0,0,DPR,0,0);cacheKey='';dirty=true}
+ function view(){
+  let cp=Math.cos(camera.pitch),forward=V(Math.sin(camera.yaw)*cp,Math.sin(camera.pitch),Math.cos(camera.yaw)*cp);
+  let eye=add(camera.target,mul(forward,camera.dist)),right=norm(cross(V(0,1,0),forward)),up=cross(forward,right);
+  let focal=Math.min(W,H)*1.58;
+  return{eye,right,up,forward,focal,p:p=>{
+   let d=sub(p,eye),z=-dot(d,forward);if(z<.18)return null;
+   return{x:W/2+dot(d,right)*focal/z,y:H/2-dot(d,up)*focal/z,z,scale:focal/z};
+  }};
+ }
+ const light=norm(V(-.55,.78,.9));
+ function render(now){
+  if(!W||!H)return;
+  const v=view(),key=[camera.yaw,camera.pitch,camera.dist,...camera.target,$('path3dTissue').checked,W,H,DPR].join('|');
+  if(key!==cacheKey){cacheKey=key;const g=tc.createRadialGradient(W*.5,H*.42,0,W*.5,H*.5,Math.max(W,H)*.72);g.addColorStop(0,'#183934');g.addColorStop(.7,'#0c2422');g.addColorStop(1,'#071818');tc.fillStyle=g;tc.fillRect(0,0,W,H);
+  if($('path3dTissue').checked){
+   const fs=[];for(const f of meshes){if(dot(f.n,sub(v.eye,f.center))<=0)continue;let q=f.p.map(v.p);if(q.some(x=>!x))continue;
+    let d=(q[0].z+q[1].z+q[2].z)/3,shade=.53+.47*Math.max(0,dot(f.n,light));fs.push({q,d,shade,c:f.color,a:f.a})}
+   fs.sort((a,b)=>b.d-a.d);
+   for(const f of fs){tc.beginPath();f.q.forEach((p,i)=>i?tc.lineTo(p.x,p.y):tc.moveTo(p.x,p.y));tc.closePath();tc.fillStyle=rgb(...f.c.map(x=>x*f.shade),f.a);tc.fill();}
+   // Relief lines are rendered only on cortex facing the current camera.
+   tc.strokeStyle='rgba(6,19,18,.42)';tc.lineWidth=1.25;tc.lineCap='round';
+   for(const f of folds){let started=false;tc.beginPath();for(const l of f){const p=v.p(l.p);if(!p||dot(l.n,sub(v.eye,l.p))<.12){started=false;continue}if(!started){tc.moveTo(p.x,p.y);started=true}else tc.lineTo(p.x,p.y)}tc.stroke()}
+  }}
+  ctx.drawImage(tissueCanvas,0,0,W,H);
+  function stroke(points,col,width,alpha=1){
+   ctx.save();ctx.strokeStyle=col;ctx.lineWidth=width;ctx.globalAlpha=alpha;ctx.lineCap='round';ctx.lineJoin='round';ctx.beginPath();
+   let moved=false;for(const p of points){const q=v.p(p);if(!q){moved=false;continue}if(!moved){ctx.moveTo(q.x,q.y);moved=true}else ctx.lineTo(q.x,q.y)}ctx.stroke();ctx.restore();
+  }
+  for(const l of lines){
+   const isActive=ear==='both'||ear===l.side;
+   stroke(l.p,'#091613',l.width+3,.85);
+   stroke(l.p,l.color||(isActive?'#7fe3c8':'#45645f'),l.width,isActive?1:.5);
+   if(l.type==='cochlea')stroke(l.p,'#fff1d0',1.25,isActive?.7:.25);
+  }
+  const sorted=routes.map(r=>({r,d:v.p(r.p[Math.floor(r.p.length/2)])?.z||0})).sort((a,b)=>b.d-a.d);
+  for(const {r} of sorted){const on=edgeOn(r.a,r.i,r.b,r.j),skip=r.j-r.i>1;
+   stroke(r.p,'#081714',on?4.8:3.1,.8);
+   stroke(r.p,on?(r.crossed?'#85cfff':'#7fe3c8'):'#3f6962',on?(skip?1.75:2.9):1.35,on?1:.54);
+   if(on&&$('path3dMotion').checked){
+    let progress=(now/1900+r.phase)%1,f=progress*(r.p.length-1),p=v.p(mix(r.p[Math.floor(f)],r.p[Math.ceil(f)],f%1));
+    if(p){ctx.fillStyle='#fff2bc';ctx.shadowColor=r.crossed?'#7fd6ff':'#7fe3c8';ctx.shadowBlur=10;ctx.beginPath();ctx.arc(p.x,p.y,2.5,0,2*PI);ctx.fill();ctx.shadowBlur=0}
+   }
+  }
+  hits=[];
+  const buttons=[];for(const s of ['L','R'])for(let i=0;i<7;i++){const p=v.p(anchors[s][i]);if(!p)continue;const current=i===selected&&s===selectedSide,on=nodeOn(s,i),radius=clamp(p.scale*(i===6?.115:i===3?.064:.085),5,21);buttons.push({p,i,s,current,on,radius});}
+  buttons.sort((a,b)=>b.p.z-a.p.z);
+  for(const n of buttons){
+   const {p,i,s,current,on,radius:r}=n;const color=current?'#ffd27e':on?'#7fe3c8':'#668b81';
+   ctx.save();if(current){ctx.shadowBlur=17;ctx.shadowColor='#ffcc78'}
+   const grad=ctx.createRadialGradient(p.x-r*.36,p.y-r*.42,r*.04,p.x,p.y,r);grad.addColorStop(0,current?'#fff2cc':on?'#d9fff1':'#9db8b0');grad.addColorStop(.5,color);grad.addColorStop(1,current?'#86602c':'#214c47');ctx.fillStyle=grad;ctx.beginPath();ctx.arc(p.x,p.y,r,0,2*PI);ctx.fill();ctx.shadowBlur=0;
+   ctx.strokeStyle=color;ctx.lineWidth=current?2:1;ctx.stroke();
+   if(current||obligatory&&requiredNodes.includes(i)){ctx.beginPath();ctx.setLineDash(current?[]:[3,3]);ctx.lineWidth=1.5;ctx.arc(p.x,p.y,r+5,0,2*PI);ctx.stroke();}ctx.restore();
+   if(p.x>=0&&p.x<=W&&p.y>=0&&p.y<=H)hits.push({s,i,x:p.x,y:p.y,r:Math.max(13,r)});
+  }
+  // Label collision avoidance; the selected structure takes priority.
+  const occupied=[];
+  const drawLabels=buttons.sort((a,b)=>Number(b.current)-Number(a.current)||Number(b.on)-Number(a.on)||a.p.z-b.p.z);
+  ctx.textBaseline='middle';ctx.font='600 11px system-ui,sans-serif';
+  for(const n of drawLabels){
+   const {p,i,s,current,on,radius}=n;if(!on&&!current)continue;if(p.x<12||p.x>W-12||p.y<12||p.y>H-12)continue;
+   const label=s+' · '+nodes[i][0]+(obligatory&&requiredNodes.includes(i)?' ★':'');
+   const w=ctx.measureText(label).width+12,h=20;let dir=p.x<W/2?-1:1;
+   let boxX=clamp(p.x+(dir<0?-radius-w-7:radius+7),4,W-w-4),boxY=clamp(p.y-h/2,4,H-h-4);
+   let b={x:boxX,y:boxY,w,h};for(let attempt=0;attempt<9&&occupied.some(o=>b.x<o.x+o.w+3&&b.x+b.w+3>o.x&&b.y<o.y+o.h+3&&b.y+b.h+3>o.y);attempt++)b.y=clamp(boxY+(attempt%2?1:-1)*Math.ceil((attempt+1)/2)*22,4,H-h-4);
+   if(!current&&occupied.some(o=>b.x<o.x+o.w&&b.x+b.w>o.x&&b.y<o.y+o.h&&b.y+b.h>o.y))continue;occupied.push(b);
+   ctx.strokeStyle=current?'#ffcf7a':'#668b81';ctx.globalAlpha=.9;ctx.lineWidth=.8;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(dir<0?b.x+b.w:b.x,b.y+h/2);ctx.stroke();ctx.globalAlpha=1;
+   ctx.fillStyle=current?'#5f4521':'#102b27e8';ctx.fillRect(b.x,b.y,w,h);ctx.strokeStyle=current?'#ffcf7a':'#416d64';ctx.strokeRect(b.x+.5,b.y+.5,w-1,h-1);ctx.fillStyle=current?'#ffe7b2':'#d3eee5';ctx.fillText(label,b.x+6,b.y+h/2);
+  }
+  for(const s of ['L','R']){let p=v.p(cochleaEnd(s));if(!p||p.x<22||p.x>W-22||p.y<20||p.y>H-20)continue;ctx.font='600 11px system-ui';ctx.fillStyle='#e9d7b0';ctx.textAlign='center';ctx.fillText(s+' · '+(document.documentElement.dataset.lang==='cn'?'耳蜗':'Cochlea'),p.x,p.y+29);ctx.textAlign='start'}
+  // Orientation glyph rotates with the camera; patient axes, not screen axes.
+  const center=V(40,H-40,0);ctx.beginPath();ctx.arc(center[0],center[1],26,0,2*PI);ctx.fillStyle='#102a27aa';ctx.fill();ctx.strokeStyle='#3d655d';ctx.stroke();
+  for(const [axis,label,col] of [[V(1,0,0),'L','#f1bd7d'],[V(0,1,0),'S','#a8e2c8'],[V(0,0,1),'A','#92d2ff']]){
+   let x=center[0]+dot(axis,v.right)*20,y=center[1]-dot(axis,v.up)*20;ctx.strokeStyle=col;ctx.fillStyle=col;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(center[0],center[1]);ctx.lineTo(x,y);ctx.stroke();ctx.font='700 10px system-ui';ctx.fillText(label,x+3,y);
+  }
+ }
+ function animate(target){
+  destination=target;tweenFrom={...camera,target:[...camera.target]};tweenStart=performance.now();dirty=true;
+  if(reduced.matches){camera={...target,target:[...target.target]};destination=null}
+ }
+ function overview(yaw=base.yaw,pitch=base.pitch){animate({...base,yaw,pitch,target:[...base.target]});say('path3dLocation','Overview','全景')}
+ function focus(){
+  const target=anchors[selectedSide][selected],dist=selected===0?6.2:selected===6?6.5:5.6;
+  // Keep the selected side and surrounding bilateral structures visible.
+  animate({yaw:camera.yaw,pitch:camera.pitch,dist,target:[...target]});say('path3dLocation',places[selected].split(' / ')[0],places[selected].split(' / ')[1]);
+ }
+ function stop(){tour=false;$('path3dTour').setAttribute('aria-pressed','false');$('path3dTour').innerHTML=labels('Play tour','播放通路')}
+ function sync({overviewRequested=false,forceFocus=false}={}){
+  let key=selectedSide+selected,changed=lastState!==null&&key!==lastState;lastState=key;dirty=true;
+  $('path3dPrev').disabled=step===0;
+  if(overviewRequested)overview();else if((changed||forceFocus)&&$('path3dFollow').checked)focus();
+  if(step===6&&tour)stop();
+ }
+ function frame(now){
+  requestAnimationFrame(frame);
+  if(!active)return;
+  if(destination){let p=clamp((now-tweenStart)/850,0,1),t=p*p*(3-2*p);camera={yaw:tweenFrom.yaw+(destination.yaw-tweenFrom.yaw)*t,pitch:tweenFrom.pitch+(destination.pitch-tweenFrom.pitch)*t,dist:tweenFrom.dist+(destination.dist-tweenFrom.dist)*t,target:mix(tweenFrom.target,destination.target,t)};dirty=true;if(p===1)destination=null}
+  if(tour&&now>=tourAt){if(step<6){step++;selected=step;pathRender();tourAt=now+1500}else stop();}
+  if(dirty||$('path3dMotion').checked&&now-last>31){render(now);dirty=false;last=now;}
+ }
+ function zoom(f){destination=null;camera.dist=clamp(camera.dist*f,2.4,32);dirty=true}
+ function orbit(dx,dy){destination=null;camera.yaw+=dx;camera.pitch=clamp(camera.pitch+dy,-1.35,1.35);dirty=true}
+ $('path3dOverview').onclick=()=>{stop();overview();};
+ $('path3dAnterior').onclick=()=>{stop();overview(0,0);};
+ $('path3dPosterior').onclick=()=>{stop();overview(PI,.06);};
+ $('path3dZoomIn').onclick=()=>zoom(.82);$('path3dZoomOut').onclick=()=>zoom(1.22);
+ $('path3dPrev').onclick=()=>{stop();step=Math.max(0,step-1);selected=step;pathRender()};
+ $('path3dFollow').onchange=()=>{if($('path3dFollow').checked)focus()};
+ $('path3dMotion').onchange=$('path3dTissue').onchange=()=>dirty=true;
+ $('path3dTour').onclick=()=>{
+  if(tour){stop();return}
+  if(step===6){step=0;selected=0;selectedSide=ear==='R'?'R':'L';pathRender();if($('path3dFollow').checked)focus()}
+  tour=true;tourAt=performance.now()+1500;$('path3dTour').setAttribute('aria-pressed','true');$('path3dTour').innerHTML=labels('Pause tour','暂停通路');
+ };
+ canvas.addEventListener('pointerdown',e=>{if(e.button!==0)return;canvas.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,startX:e.clientX,startY:e.clientY};canvas.classList.add('dragging')});
+ canvas.addEventListener('pointermove',e=>{if(!drag)return;let dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.x=e.clientX;drag.y=e.clientY;if(Math.abs(dx)+Math.abs(dy)>0)orbit(-dx*.008,dy*.008)});
+ canvas.addEventListener('pointerup',e=>{if(!drag)return;let d=drag;drag=null;canvas.classList.remove('dragging');if(Math.hypot(e.clientX-d.startX,e.clientY-d.startY)>6)return;
+  const r=canvas.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;
+  const hit=hits.map(h=>({...h,d:Math.hypot(mx-h.x,my-h.y)})).filter(h=>h.d<h.r+4).sort((a,b)=>a.d-b.d)[0];
+  if(hit){stop();selected=hit.i;selectedSide=hit.s;pathRender();if($('path3dFollow').checked)focus()}
+ });
+ canvas.addEventListener('pointercancel',()=>{drag=null;canvas.classList.remove('dragging')});
+ canvas.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(clamp(e.deltaY,-250,250)*.0015))},{passive:false});
+ canvas.addEventListener('keydown',e=>{const keys={ArrowLeft:()=>orbit(-.17,0),ArrowRight:()=>orbit(.17,0),ArrowUp:()=>orbit(0,-.13),ArrowDown:()=>orbit(0,.13),'+':()=>zoom(.82),'=':()=>zoom(.82),'-':()=>zoom(1.22),Home:()=>overview()};if(keys[e.key]){e.preventDefault();keys[e.key]()}});
+ if('ResizeObserver'in window)new ResizeObserver(resize).observe(canvas);else window.addEventListener('resize',resize);
+ if('IntersectionObserver'in window)new IntersectionObserver(([e])=>{active=e.isIntersecting;if(active){dirty=true;resize()}else if(tour)stop()},{rootMargin:'100px'}).observe(canvas);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+ if('MutationObserver'in window)new MutationObserver(()=>dirty=true).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']});
+ say('path3dLocation','Overview','全景');resize();requestAnimationFrame(frame);
+ return {sync,stop,overview,focus,refresh(){dirty=true}};
+}
+
+const path3D=createPath3D();
+function pathRender(opts){
  let s='<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="#7fe3c8"/></marker></defs><text x="115" y="15" text-anchor="middle">LEFT / 左</text><text x="335" y="15" text-anchor="middle">RIGHT / 右</text>';
  edgeData.forEach(([a,i,b,j,cross])=>{const skip=j-i>1&&a===b;let d=skip?'M'+(x[a]-65)+' '+y(i)+' Q'+(x[a]-105)+' '+(y(i)+70)+' '+(x[b]-65)+' '+y(j):'M'+x[a]+' '+(y(i)+19)+' L'+x[b]+' '+(y(j)-19);s+='<path d="'+d+'" class="edge '+(cross?'cross ':'')+(edgeOn(a,i,b,j)?'active':'')+'" '+(skip?'stroke-dasharray="4 3" ':'')+'marker-end="url(#ar)"/>'});
  for(const side of ['L','R'])nodes.forEach((n,i)=>{let cls='node'+(nodeOn(side,i)?' highlight':'')+(i===selected&&side===selectedSide?' selected':'')+(obligatory&&requiredNodes.includes(i)?' required':'');s+='<g class="'+cls+'" data-node="'+i+'" data-side="'+side+'" role="button" tabindex="0" aria-label="'+side+' '+n[1]+'"><rect x="'+(x[side]-67)+'" y="'+(y(i)-18)+'" width="134" height="36" rx="9"/><text x="'+x[side]+'" y="'+(y(i)+4)+'" text-anchor="middle">'+n[0]+(obligatory&&requiredNodes.includes(i)?' ★':'')+'</text></g>'});
- $('pathGraph').innerHTML=s;$('pathGraph').querySelectorAll('[data-node]').forEach(el=>{let act=()=>{selected=+el.dataset.node;selectedSide=el.dataset.side;pathRender()};el.onclick=act;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act();$('pathGraph').querySelector('[data-node="'+selected+'"][data-side="'+selectedSide+'"]').focus()}}});
+ $('pathGraph').innerHTML=s;$('pathGraph').querySelectorAll('[data-node]').forEach(el=>{let act=()=>{path3D.stop();selected=+el.dataset.node;selectedSide=el.dataset.side;pathRender({forceFocus:true})};el.onclick=act;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();act();$('pathGraph').querySelector('[data-node="'+selected+'"][data-side="'+selectedSide+'"]').focus()}}});
  let n=nodes[selected];$('nodeInfo').innerHTML='<h3>'+n[0]+' · '+labels(n[1],n[2])+'</h3>'+labels(n[3],n[4]);say('pathStatus','Step '+(step+1)+' of 7 · '+nodes[step][1], '第 '+(step+1)+' 站 · '+nodes[step][2]);
  $('stepPath').disabled=step===6;
+ path3D.sync(opts);
 }
 $('pathTable').innerHTML=nodes.map(n=>'<tr><td><b>'+n[0]+'</b><br>'+labels(n[1],n[2])+'</td><td>'+labels(n[3],n[4])+'</td></tr>').join('');
-$('earChoice').querySelectorAll('button').forEach(b=>b.onclick=()=>{ear=b.dataset.ear;step=6;selectButtons('earChoice','ear',ear);pathRender()});
-$('stepPath').onclick=()=>{step=Math.min(6,step+1);selected=step;pathRender()};$('replayPath').onclick=()=>{step=0;selected=0;selectedSide=ear==='R'?'R':'L';pathRender()};$('allPath').onclick=()=>{step=6;pathRender()};$('required').onclick=()=>{obligatory=!obligatory;$('required').setAttribute('aria-pressed',obligatory);pathRender()};pathRender();
+$('earChoice').querySelectorAll('button').forEach(b=>b.onclick=()=>{path3D.stop();ear=b.dataset.ear;step=6;selectButtons('earChoice','ear',ear);pathRender({overviewRequested:true})});
+$('stepPath').onclick=()=>{path3D.stop();step=Math.min(6,step+1);selected=step;pathRender({forceFocus:true})};$('replayPath').onclick=()=>{path3D.stop();step=0;selected=0;selectedSide=ear==='R'?'R':'L';pathRender({forceFocus:true})};$('allPath').onclick=()=>{path3D.stop();step=6;pathRender({overviewRequested:true})};$('required').onclick=()=>{obligatory=!obligatory;$('required').setAttribute('aria-pressed',obligatory);pathRender()};pathRender();
 function tono(){let pos=+$('freq').value/100,f=Math.round(100*Math.pow(100,pos));$('freqVal').textContent=f+' Hz';let s='<text x="100" y="15">Low</text><text x="350" y="15">High</text>';['CN','SOC','IC','vMGB','A1'].forEach((n,i)=>{let yy=27+i*22;s+='<text x="8" y="'+(yy+12)+'">'+n+'</text>';for(let j=0;j<20;j++)s+='<rect x="'+(90+j*15)+'" y="'+yy+'" width="13" height="14" rx="3" fill="'+(Math.abs(j/19-pos)<.07?'#ffcf7a':'hsl('+(155+j*4)+',40%,32%)')+'"/>'});$('tonoGraph').innerHTML=s}
 $('freq').oninput=tono;tono();
 function cortex(c){selectButtons('cortexChoice','cortex',c);say('cortexInfo',c==='what'?'Ventral/anterior stream: identify the auditory object (e.g. speech or music).':'Dorsal/posterior stream: spatial location and motion of the auditory object.',c==='what'?'腹侧/前部通路：识别声音是什么。':'背侧/后部通路：判断声音在哪里和如何移动。')}
@@ -184,3 +445,4 @@ $('checkOrder').onclick=()=>{let n=order.filter((v,i)=>v===i).length;say('orderR
 $('resetOrder').onclick=()=>{order=shuffle(nodes.map((_,i)=>i));orderRender();$('orderResult').textContent=''};orderRender();
 </script>
 </body></html>
+
