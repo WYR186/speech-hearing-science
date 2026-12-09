@@ -4,18 +4,59 @@
 .audio-toolbar{position:sticky;top:0;z-index:3;background:#0f2420ee;backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin:0 0 1rem}.audio-toolbar label{flex:1 1 130px}.audio-toolbar input{max-width:150px}.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.6rem}.meter{height:12px;border-radius:20px;background:#0c201b;overflow:hidden;margin:.25rem 0}.meter span{display:block;background:var(--mint);height:100%;border-radius:20px}.legend small{display:inline-block}.harmonics{display:flex;flex-wrap:wrap;gap:.35rem}.harmonics label{padding:.35rem .65rem;border:1px solid var(--line);border-radius:8px;cursor:pointer}.audio-status{font-size:.85rem;color:var(--muted)}.formula{font-size:1.15rem;font-weight:700;color:var(--mint)}.section-intro{max-width:80ch}.chip{display:inline-block;background:#102a23;padding:.25rem .6rem;border-radius:100px;font-size:.85rem}.audio-toolbar button{padding:.35rem .65rem}.chart text{font-size:11px}.row-split{display:flex;justify-content:space-between;align-items:center;gap:.7rem;flex-wrap:wrap}.quiz-feedback{margin-top:.25rem}@media(max-width:760px){.audio-toolbar{position:relative}.audio-toolbar label{flex:1}.audio-toolbar input{max-width:100%}}
 
 .lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.metric small{display:block}.chart{margin:.5rem 0}.audio-toolbar input{max-width:100%}.source{margin-top:.7rem}.quiz-feedback{min-height:1.25em}svg .label{font-size:12px}.formula{overflow-wrap:anywhere}@media(max-width:470px){.lab-grid{grid-template-columns:1fr 1fr}.metric b{font-size:1.05rem}}
+
+.spatial-stage{background:#0b201b;border:1px solid var(--line);border-radius:13px;overflow:hidden;margin:.5rem 0}
+.spatial-stage canvas{display:block;width:100%;height:auto;aspect-ratio:460/365;touch-action:none;cursor:grab}
+.spatial-stage canvas:active{cursor:grabbing}
+.spatial-stage canvas:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+.spatial-header{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.65rem .7rem .2rem;flex-wrap:wrap}
+.spatial-header strong{font-size:.95rem;color:var(--mint)}
+.spatial-actions{display:flex;align-items:center;gap:.35rem;flex-wrap:wrap;padding:.5rem .65rem .65rem}
+.spatial-actions button{font-size:.76rem;padding:.3rem .51rem;border-radius:7px;min-height:32px}
+.spatial-note{font-size:.78rem;padding:0 .7rem .65rem;margin:0;color:var(--muted)}
+.spatial-key{font-size:.75rem;padding:.35rem .7rem;display:flex;gap:.65rem;flex-wrap:wrap;color:var(--muted)}
+.spatial-dash{display:inline-block;width:20px;border-top:2px dashed var(--gold);vertical-align:middle;margin-right:4px}
+.spatial-stage[hidden],#head2D[hidden]{display:none}
+@media(max-width:470px){.spatial-actions button{min-height:36px}}
 </style></head><body>
 <header><a id="back" href="index.html?lang=mixed">← Journey Through the Ear · 3D</a><div class="buttons" aria-label="Language"><button data-lang="en">EN</button><button data-lang="mixed">EN + 中</button><button data-lang="cn">中文</button></div></header>
 <main><div class="eyebrow">SHS 240 · Unit III · L25 + L26</div><h1><span class="en">Binaural Hearing &amp; Speech</span><span class="cn">双耳听觉与语音感知</span></h1><p><span class="en">Explore how two ears locate a sound, then how vocal-fold vibration and vocal-tract resonances create speech.</span><span class="cn">从两耳的时间、声级与频谱线索理解定位，再从声源和声道滤波理解语音。</span></p>
 <nav class="quick"><a href="#l25">01 ITD / ILD</a><a href="#hrtf">02 HRTF</a><a href="#binaural">03 Binaural benefits</a><a href="#l26">04 Source–filter</a><a href="#vowels">05 Vowels</a><a href="#invariance">06 Invariance</a><a href="#check">07 Quiz / 自测</a></nav>
 <div class="audio-toolbar"><label for="volume">Audio volume / 音量 <output id="volVal">15%</output><input id="volume" type="range" min="0" max="100" value="15" step="1"></label><button id="stop" type="button">Stop / 停止</button><span id="audioStatus" class="audio-status" role="status">Silent until you press Play · 教学演示，非听力测试</span></div>
 <section class="card" id="l25"><span class="pill">01 · L25 · LA25 · Duplex theory</span><h2><span class="en">Where is the sound?</span><span class="cn">声音从哪来？</span></h2><div class="grid"><div>
-<div class="chart"><svg id="headChart" viewBox="0 0 460 315" role="img" aria-label="Top view of head and adjustable source azimuth"></svg></div>
+
+<div class="spatial-stage" id="head3D" hidden>
+  <div class="spatial-header">
+    <strong><span class="en">Anatomical spatial model</span> <span class="cn">三维头部定位模型</span></strong>
+    <span class="chip"><span class="en">3D · horizontal plane</span><span class="cn">水平声源面</span></span>
+  </div>
+  <canvas id="spatialCanvas" width="460" height="365" tabindex="0" role="img" aria-label="Rotatable three-dimensional head and anatomical left/right pinnae, with a horizontal sound source. Use arrow keys or drag to orbit.">3D head model / 三维头部模型</canvas>
+  <div class="spatial-key">
+    <span><span class="dot" style="background:var(--blue)"></span>L · 左耳</span>
+    <span><span class="dot" style="background:var(--mint)"></span>R · 右耳</span>
+    <span><span class="dot" style="background:var(--gold)"></span>Source · 声源</span>
+    <span><span class="spatial-dash"></span><span class="en">shadowed guide</span><span class="cn">绕射路径示意</span></span>
+  </div>
+  <div class="spatial-actions" role="group" aria-label="Anatomical camera views and visual pulse">
+    <button type="button" data-spatial-view="oblique" aria-pressed="true"><span class="en">3/4</span><span class="cn">斜视</span></button>
+    <button type="button" data-spatial-view="top" aria-pressed="false"><span class="en">Top</span><span class="cn">俯视</span></button>
+    <button type="button" data-spatial-view="front" aria-pressed="false"><span class="en">Front</span><span class="cn">前视</span></button>
+    <button type="button" data-spatial-view="side" aria-pressed="false"><span class="en">Right</span><span class="cn">右侧</span></button>
+    <button type="button" data-spatial-view="back" aria-pressed="false"><span class="en">Back</span><span class="cn">后视</span></button>
+    <button type="button" id="visualPulse"><span class="en">▶ Visual pulse</span><span class="cn">可视脉冲</span></button>
+    <button type="button" id="stopVisual"><span class="en">Stop visual</span><span class="cn">暂停示意</span></button>
+    <button type="button" id="toggleHead2D" aria-expanded="false" aria-controls="head2D"><span class="en">2D reference</span><span class="cn">二维参考</span></button>
+  </div>
+  <p class="spatial-note"><span class="en">Drag or use arrow keys to orbit the same head. The source is a direction marker, not a measured distance. The coloured lines illustrate the far-field spherical timing paths; dashed lines indicate the shadowed side. Pulse timing is slowed, and its brightness represents relative modeled level, not absolute pressure.</span>
+  <span class="cn">拖动或用方向键旋转同一个头部。声源标记只表示方向，不代表实测距离。彩色线为远场球形头模型的时间差路径，虚线表示受头部遮挡的一侧。脉冲慢放，亮度只示意模型相对声级，非真实声压。</span></p>
+</div>
+<div class="chart" id="head2D"><svg id="headChart" viewBox="0 0 460 315" role="img" aria-label="Top view of head and adjustable source azimuth"></svg></div>
+
 <div class="controls"><label>Azimuth / 方位角 <output id="angleVal"></output><input id="angle" type="range" min="-180" max="180" step="5" value="45"></label><label>Frequency / 频率<select id="freq"><option value="250">250 Hz</option><option value="500" selected>500 Hz</option><option value="1000">1000 Hz</option><option value="1500">1500 Hz</option><option value="2500">2500 Hz</option><option value="4000">4000 Hz</option><option value="8000">8000 Hz</option></select></label></div>
 <div class="lab-grid"><div class="metric">ITD (tL − tR)<b id="itd"></b><small id="early"></small></div><div class="metric">ILD (R − L)<b id="ild"></b><small id="loud"></small></div><div class="metric">Wavelength / 波长<b id="wave"></b></div><div class="metric">Dominant cue / 主要线索<b id="duplex"></b></div></div>
 <div class="chart"><svg id="earWave" viewBox="0 0 460 185" role="img" aria-label="Relative left and right ear pressure waves"></svg></div>
 <div class="controls"><label>Audio cue / 音频线索<select id="cue"><option value="both">ITD + ILD</option><option value="itd">ITD only</option><option value="ild">ILD only</option></select></label><button class="primary" id="playLoc">Play stereo tone / 播放</button></div>
-<p class="source">Headphones recommended; keep volume low. Stereo cue simulation, no individualized HRTF. The head is a simplified sphere (radius 8.75 cm, sound speed 343 m/s). ITD uses a spherical-path approximation; ILD is an illustrative frequency-dependent estimate, not measured human data. Front/back have matching lateral cues in this model.</p></div><div>
+<p class="source">Headphones recommended; keep volume low. Stereo cue simulation, no individualized HRTF. The numerical cues use a simplified sphere (radius 8.75 cm, sound speed 343 m/s). The anatomical 3D head surface is an original teaching mesh, not a specimen scan. ITD uses a spherical-path approximation; ILD is an illustrative frequency-dependent estimate, not measured human data. Front/back have matching lateral cues in this model.</p></div><div>
 <h3>Three localization cues / 三种定位线索</h3><table><thead><tr><th>Cue</th><th>Remember / 记住</th></tr></thead><tbody><tr><td>ITD (Interaural Time Difference)</td><td>Difference in arrival time. Low frequencies: phase locking supports timing; high-frequency pure-tone cycles become ambiguous. / 低频时间差</td></tr><tr><td>ILD (Interaural Level Difference)</td><td>Head shadow attenuates the far ear more at high frequencies; long wavelengths diffract around the head. / 高频声级差</td></tr><tr><td>Monaural spectral cues</td><td>Pinna, head and torso shape the spectrum; elevation and front/back information. / 单耳频谱线索</td></tr></tbody></table>
 <div class="callout"><b>Duplex theory:</b> for horizontal pure-tone localization, ITD dominates below about 1500 Hz; ILD dominates above about 1500 Hz. The crossover is not a hard biological cutoff. Lecture observations show localization is relatively poor around 2–3 kHz. <p class="cn">Rayleigh 双工理论：低频依赖时间差，高频依赖声级差；1.5 kHz 是教学分界，2–3 kHz 附近可能两种线索都不够有效。</p></div>
 <h3>Brainstem connection / 脑干</h3><p><b>MSO</b> (medial superior olive): classically associated with binaural timing comparisons. <b>LSO</b> (lateral superior olive): compares level-related inputs, including ipsilateral excitation and contralateral inhibition via MNTB. These are simplified roles, not exclusive channels. <span class="cn">MSO 主要与 ITD 相关；LSO 主要与 ILD 相关。此处为连接 M9 的补充生理解释。</span></p>
@@ -37,7 +78,7 @@
 <section class="card" id="invariance"><span class="pill">06 · L26 · speech categorization</span><h2>Lack of invariance <span class="cn">｜语音不变性问题</span></h2><div class="grid"><div><p><b>Same phoneme, different acoustics:</b> speakers differ in vocal-fold size, vocal tract dimensions and articulation. Even the same speaker changes the acoustics of a phoneme depending on the neighboring sounds (coarticulation), speaking rate and context. Yet listeners often perceive the same linguistic category.</p><p class="cn">相同音素在不同人之间、甚至同一个人不同上下文中，声学特征都可能变化。人脑需要结合多个线索、语言经验和上下文做推断，而不是依赖单一恒定声学参数。</p></div><div><p><b>Other L26 concepts:</b> consonants use duration, voice onset time, bursts and spectral energy; speech perception may use visual information (McGurk effect) and context. Motor theories and alternative perceptual units are hypotheses, not established single solutions. Hearing can affect speech through auditory feedback.</p><p class="cn">古典歌唱中的 singer’s formant cluster 常在约 3 kHz 聚集 F3–F5，使声音更有穿透感；不是所有歌唱风格都采用它。</p></div></div><div class="callout">Try the tract-scale slider above: the formant pattern shifts even for the same selected vowel. This illustrates why absolute formant numbers alone cannot define every speaker's vowel.</div></section>
 <section class="card" id="check"><span class="pill">07 · Original practice</span><h2>Knowledge check <span class="cn">｜期末自测</span></h2><p><span class="en">Original questions inspired by the official final guide, L25/L26 and verified Quiz 11 concepts. None are presented as actual exam questions.</span><span class="cn">以下是原创练习，已核对正式复习指南、讲义与 Quiz 11 考点，不复制课程原题。</span></p><form id="quiz"></form><div class="buttons"><button id="grade" class="primary">Check answers / 判分</button><button id="resetQuiz">Reset / 重置</button></div><p class="readout" id="score" aria-live="polite"></p></section>
 <section class="card"><h2>Source map <span class="cn">｜来源说明</span></h2><p class="source">Official supplement received Dec 8: L25 Binaural Hearing (9 pages), L26 Speech and Voice Perception I (8 pages), Final Exam Study Guide Modules 6–12, Canvas LA25/LA26 and verified Quiz 11 concept coverage. Original illustrations and models; MSO/LSO details and spherical-path approximation are supplemental teaching explanations. December 8 L27 classroom record is reserved for Module 12. No official PDF, private Canvas page, grades, or classroom transcript is included.</p><p><a id="prev" href="module-10.html?lang=mixed">← Module 10 · Auditory Perception</a> · <a id="home" href="index.html?lang=mixed">3D journey / 返回旅程</a></p></section>
-</main><script>
+</main><script src="assets/binaural-spatial.js?v=1"></script><script>
 'use strict';
 const $=id=>document.getElementById(id),num=id=>Number($(id).value),clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),r=n=>Math.round(n),rad=n=>n*Math.PI/180;
 const C={mint:'#7fe3c8',blue:'#7fd6ff',gold:'#ffcf7a',purple:'#c6a8ff',grid:'#34574c',muted:'#aac4ba'};
@@ -47,12 +88,36 @@ const txt=(x,y,t,a='start',c=C.muted)=>'<text x="'+x+'" y="'+y+'" text-anchor="'
 const ln=(x,y,x2,y2,c=C.grid,w=1,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+x2+'" y2="'+y2+'" stroke="'+c+'" stroke-width="'+w+'"'+(d?' stroke-dasharray="'+d+'"':'')+'/>';
 const dot=(x,y,rr,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+rr+'" fill="'+c+'"/>';
 const poly=(p,c,w=2)=>'<polyline points="'+p.map(v=>v.map(x=>x.toFixed(2)).join(',')).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" stroke-linejoin="round"/>';
-function lang(value){if(!['en','mixed','cn'].includes(value))value='mixed';document.documentElement.dataset.lang=value;document.documentElement.lang=value==='cn'?'zh-Hans':'en';document.querySelectorAll('button[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===value)));['back','home'].forEach(id=>$(id).href='index.html?lang='+value);$('prev').href='module-10.html?lang='+value;const url=new URL(location.href);url.searchParams.set('lang',value);history.replaceState(null,'',url)}
+function lang(value){if(!['en','mixed','cn'].includes(value))value='mixed';document.documentElement.dataset.lang=value;document.documentElement.lang=value==='cn'?'zh-Hans':'en';window.m11LocalizationScene?.setLanguage(value);document.querySelectorAll('button[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===value)));['back','home'].forEach(id=>$(id).href='index.html?lang='+value);$('prev').href='module-10.html?lang='+value;const url=new URL(location.href);url.searchParams.set('lang',value);history.replaceState(null,'',url)}
 document.querySelectorAll('button[data-lang]').forEach(b=>b.onclick=()=>lang(b.dataset.lang));lang(new URLSearchParams(location.search).get('lang')||'mixed');
 function localization(angle,f){const lateral=Math.asin(Math.sin(rad(angle))),itd=.0875/343*(lateral+Math.sin(lateral)),ild=18*(f*f/(f*f+1500**2))*Math.sin(lateral);return {itd,ild,lambda:343/f,lateral}}
 const signed=(n,d=0)=>(n>0?'+':'')+n.toFixed(d);
+const locScene=(()=>{if(!window.BinauralSpatial)return null;$('head3D').hidden=false;
+  try{return window.BinauralSpatial.create($('spatialCanvas'))||null}catch(error){console.warn('Spatial model unavailable:',error);return null}
+})();
+if(!locScene)$('head3D').hidden=true;
+if(locScene){
+  window.m11LocalizationScene=locScene;
+  locScene.setLanguage(document.documentElement.dataset.lang);
+  $('head3D').hidden=false;$('head2D').hidden=true;
+  document.querySelectorAll('[data-spatial-view]').forEach(b=>b.onclick=()=>{
+    document.querySelectorAll('[data-spatial-view]').forEach(other=>other.setAttribute('aria-pressed',String(other===b)));
+    locScene.setView(b.dataset.spatialView);
+  });
+  // An orbit is no longer one of the preset views.
+  const clearView=()=>document.querySelectorAll('[data-spatial-view]').forEach(b=>b.setAttribute('aria-pressed','false'));
+  $('spatialCanvas').addEventListener('pointerdown',clearView);
+  $('spatialCanvas').addEventListener('keydown',e=>{if(e.key.startsWith('Arrow'))clearView()});
+  $('visualPulse').onclick=()=>locScene.pulse();
+  $('stopVisual').onclick=()=>locScene.stopPulse();
+  $('toggleHead2D').onclick=()=>{
+    $('head2D').hidden=!$('head2D').hidden;
+    $('toggleHead2D').setAttribute('aria-expanded',String(!$('head2D').hidden));
+  };
+}
+
 function drawLoc(){const angle=num('angle'),f=num('freq'),m=localization(angle,f),z=rad(angle),x=230+Math.sin(z)*119,y=151-Math.cos(z)*119;let s='<circle cx="230" cy="151" r="119" stroke="'+C.grid+'" fill="none" stroke-dasharray="4 4"/><circle cx="230" cy="151" r="67" fill="#244c43" stroke="'+C.mint+'" stroke-width="2"/><path d="M218 87 L230 70 L242 87" fill="#244c43" stroke="'+C.mint+'"/>';
-s+=ln(230,151,x,y,C.gold,1,'4 4')+ln(x,y,158,151,C.blue,2,'4 4')+ln(x,y,302,151,C.mint,2,'4 4')+dot(158,151,10,C.blue)+dot(302,151,10,C.mint)+dot(x,y,10,C.gold)+txt(146,176,'L','middle',C.blue)+txt(314,176,'R','middle',C.mint)+txt(230,20,'0° · Front','middle')+txt(230,304,'±180° · Back','middle')+txt(79,151,'−90°','middle')+txt(381,151,'+90°','middle')+txt(230,155,'Head','middle')+txt(230,282,'Azimuth '+signed(angle)+'°','middle');$('headChart').innerHTML=s;
+s+=ln(230,151,x,y,C.gold,1,'4 4')+ln(x,y,158,151,C.blue,2,'4 4')+ln(x,y,302,151,C.mint,2,'4 4')+dot(158,151,10,C.blue)+dot(302,151,10,C.mint)+dot(x,y,10,C.gold)+txt(146,176,'L','middle',C.blue)+txt(314,176,'R','middle',C.mint)+txt(230,20,'0° · Front','middle')+txt(230,304,'±180° · Back','middle')+txt(79,151,'−90°','middle')+txt(381,151,'+90°','middle')+txt(230,155,'Head','middle')+txt(230,282,'Azimuth '+signed(angle)+'°','middle');$('headChart').innerHTML=s;locScene?.setCue(angle,f,m);
 $('angleVal').textContent=signed(angle)+'°';$('itd').textContent=signed(m.itd*1e6)+' μs';$('ild').textContent=signed(m.ild,1)+' dB';$('wave').textContent=(m.lambda*100).toFixed(1)+' cm';say('early',Math.abs(m.itd)<1e-8?'Equal arrival':m.itd>0?'Right earlier':'Left earlier',Math.abs(m.itd)<1e-8?'同时到达':m.itd>0?'右耳先到':'左耳先到');say('loud',Math.abs(m.ild)<.005?'Equal level':m.ild>0?'Right louder':'Left louder',Math.abs(m.ild)<.005?'声级相等':m.ild>0?'右耳更强':'左耳更强');say('duplex',f<1500?'ITD':f>1500?'ILD':'Crossover',f<1500?'时间差':f>1500?'声级差':'过渡区');
 const gainL=Math.pow(10,-Math.max(0,m.ild)/20),gainR=Math.pow(10,Math.min(0,m.ild)/20),delayL=Math.max(0,m.itd),delayR=Math.max(0,-m.itd),duration=4/f+Math.abs(m.itd);let w=txt(8,43,'L','start',C.blue)+txt(8,115,'R','start',C.mint)+ln(37,45,449,45)+ln(37,117,449,117);for(let i=0;i<=4;i++)w+=ln(37+i*102,10,37+i*102,151)+txt(37+i*102,166,(i/4*duration*1000).toFixed(2),'middle');const wave=(delay,g,cy)=>Array.from({length:501},(_,i)=>{const t=i/500*duration;return [37+i/500*411,cy-(t<delay?0:28*g*Math.sin(2*Math.PI*f*(t-delay)))]});w+=poly(wave(delayL,gainL,45),C.blue)+poly(wave(delayR,gainR,117),C.mint)+txt(243,180,'Time (ms) · illustrative pressure','middle');$('earWave').innerHTML=w}
 $('angle').oninput=$('freq').onchange=drawLoc;drawLoc();
@@ -109,3 +174,4 @@ $('quiz').innerHTML=quiz.map((q,i)=>'<fieldset><legend>'+(i+1)+'. '+pair(q[0],q[
 $('grade').onclick=()=>{let correct=0,answered=0;quiz.forEach((q,i)=>{const a=document.querySelector('input[name=q'+i+']:checked');if(!a){$('fb'+i).className='quiz-feedback';say('fb'+i,'Unanswered','未回答');return}answered++;const ok=Number(a.value)===q[3];if(ok)correct++;$('fb'+i).className='quiz-feedback '+(ok?'correct':'wrong');say('fb'+i,(ok?'Correct. ':'Incorrect. ')+q[4],(ok?'正确。':'错误。')+q[5])});say('score',correct+' / '+quiz.length+' correct · '+answered+' answered','正确 '+correct+' / '+quiz.length+' · 已答 '+answered+' 题')};
 $('resetQuiz').onclick=()=>{$('quiz').reset();quiz.forEach((q,i)=>{$('fb'+i).className='quiz-feedback';$('fb'+i).textContent=''});$('score').textContent=''};
 </script></body></html>
+
