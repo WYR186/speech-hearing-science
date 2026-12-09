@@ -2,6 +2,13 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## Module 8 · 3D microscopy & cochlear bridge — 2026-12-08
+
+- [Cochlea entry](https://wyr186.github.io/speech-hearing-science/index.html?lang=mixed&stage=cochlea) and [Organ of Corti entry](https://wyr186.github.io/speech-hearing-science/index.html?lang=mixed&stage=hair-cells) now show a contextual link into [Module 8 · Hair cell lab](https://wyr186.github.io/speech-hearing-science/module-8.html?lang=mixed#l19). Return links preserve the selected language and anatomical station.
+- Added original WebGL 3D models: a pear-shaped inner hair cell with three graded stereocilia rows, tip links, cutaway nucleus, basal ribbon synapses and auditory fibers; three outer hair cell rows with two longitudinal examples per row, voltage-dependent length and Prestin-rich lateral walls. Orbit, zoom, cutaway, labels, slow-motion animation and default-on ion X-ray. Controls remain synchronized with the existing relative transduction and amplifier models. All seven SVG charts and the quiz are retained; 2D fallback remains available.
+- Code commits: [`f29d59a`](https://github.com/WYR186/speech-hearing-science/commit/f29d59a61ab7cc8dba2de9dde4b0d4ffc48a3608) (M8), [`a5b405d`](https://github.com/WYR186/speech-hearing-science/commit/a5b405d0130a953fc6f959fd184c7028c63c70e2) (cochlear bridge).
+- Pre-deployment checks: both inline scripts parse, unique HTML IDs, finite WebGL procedural geometry in mocked rendering, and OHC length responds to depolarization. All models are original teaching approximations, not tissue reconstructions or diagnostic simulations. Live-browser verification follows the manual Pages deployment.
+
 ## Module 7 refinement — 2026-12-08
 
 - [Live volumetric neuron](https://wyr186.github.io/speech-hearing-science/module-7.html?lang=mixed&v=d7d8-0ef7#l17): replaced near-planar dendrites with 14 spatially oriented primary branches and irregular, tapered secondary and tertiary branches. Rebuilt terminal boutons and neighboring dendrite in 3D; added oblique, front, top, and back camera presets and unrestricted orbit. Cutaway faces the current camera.
