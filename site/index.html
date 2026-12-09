@@ -8,11 +8,11 @@
   <title>Journey Through the Ear | Speech &amp; Hearing Science</title>
   <link rel="stylesheet" href="assets/style.css">
   <link rel="stylesheet" href="assets/ear-3d.css?v=3">
-  <script defer src="assets/ear-3d.js?v=c3dedd3"></script>
+  <script defer src="assets/ear-3d.js?v=2cde99a"></script>
   <style>@media(max-width:600px){.e3-top{flex-wrap:wrap}.e3-tools{flex-wrap:wrap;min-width:0;justify-content:flex-end}.e3-top .e3-title{flex:1 1 auto}}</style>
 <style>
 .e3-bridge{display:none;margin:0 0 .95rem;padding:.85rem 1rem;border:1px solid #49776b;border-radius:13px;background:linear-gradient(135deg,#193c34,#142c29);color:#e5f6ee}
-body[data-station="cochlea"] .e3-bridge,body[data-station="hair-cells"] .e3-bridge{display:block}.e3-bridge h2{font-size:1rem;margin:.25rem 0}.e3-bridge p{font-size:.8rem;line-height:1.45;color:#b6d2c9;margin:.25rem 0 .65rem}.e3-bridge .eyebrow{font-size:.65rem;color:#85dec8;letter-spacing:.09em}.e3-bridge a{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.62rem .75rem;border-radius:8px;background:#7fe3c8;color:#102821;font-weight:700;text-decoration:none;font-size:.85rem}.e3-bridge a+a{margin-top:.35rem;background:transparent;border:1px solid #4c756a;color:#b7e9d8}.e3-bridge a:focus-visible{outline:2px solid #ffcf7a;outline-offset:3px}.e3-bridge .cochlea-only{display:none}body[data-station="cochlea"] .e3-bridge .cochlea-only{display:flex}
+body[data-station="cochlea"] .e3-bridge,body[data-station="hair-cells"] .e3-bridge{display:block}.e3-bridge h2{font-size:1rem;margin:.25rem 0}.e3-bridge p{font-size:.8rem;line-height:1.45;color:#b6d2c9;margin:.25rem 0 .65rem}.e3-bridge .eyebrow{font-size:.65rem;color:#85dec8;letter-spacing:.09em}.e3-bridge a{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.62rem .75rem;border-radius:8px;background:#7fe3c8;color:#102821;font-weight:700;text-decoration:none;font-size:.85rem}.e3-bridge a+a{margin-top:.35rem;background:transparent;border:1px solid #4c756a;color:#b7e9d8}.e3-bridge a:focus-visible{outline:2px solid #ffcf7a;outline-offset:3px}.e3-bridge .cochlea-only{display:none}body[data-station="cochlea"] .e3-bridge .cochlea-only{display:flex}.e3-bridge .hair-only{display:none}body[data-station="hair-cells"] .e3-bridge .hair-only{display:flex}
 </style></head>
 <body class="ear3d-page">
   <a class="skip-link" href="#panel"><span class="en-only">Skip to the lesson panel</span><span class="cn-only">跳到学习面板</span></a>
@@ -108,9 +108,10 @@ body[data-station="cochlea"] .e3-bridge,body[data-station="hair-cells"] .e3-brid
       <section class="e3-bridge" aria-label="Continue into Module 8">
         <div class="eyebrow">COCHLEA → MODULE 8 · L19</div>
         <h2><span class="en-only">Inside the Organ of Corti</span><span class="cn-only">深入柯蒂氏器</span></h2>
-        <p><span class="en-only">From the basilar membrane to hair-cell transduction and auditory codes.</span><span class="cn-only">从基底膜振动到毛细胞换能，再到听觉神经编码。</span></p>
+        <p><span class="en-only">One inner and three outer hair-cell rows run along the basilar membrane inside scala media. Both stations use the same 3D anatomy.</span><span class="cn-only">一排内毛细胞和三排外毛细胞沿中阶内的基底膜排列。两站共用同一套三维解剖结构。</span></p>
         <a id="cochlea-m8" href="module-8.html?lang=mixed&amp;from=cochlea#l19"><span><span class="en-only">Enter M8 · Hair cell lab</span><span class="cn-only">进入 M8 · 毛细胞实验</span></span><span aria-hidden="true">↗</span></a>
-        <a class="cochlea-only" id="cochlea-corti" data-go="hair-cells" href="index.html?lang=mixed&amp;stage=hair-cells"><span><span class="en-only">Explore the 3D Organ of Corti</span><span class="cn-only">先放大 3D 柯蒂氏器</span></span><span aria-hidden="true">→</span></a>
+        <a class="cochlea-only" id="cochlea-corti" data-go="hair-cells" href="index.html?lang=mixed&amp;stage=hair-cells"><span><span class="en-only">Zoom into the actual hair cells</span><span class="cn-only">放大耳蜗中的毛细胞</span></span><span aria-hidden="true">→</span></a>
+        <a class="hair-only" id="corti-cochlea" data-go="cochlea" href="index.html?lang=mixed&amp;stage=cochlea"><span><span class="en-only">Zoom out to the whole cochlea</span><span class="cn-only">缩小回到完整耳蜗</span></span><span aria-hidden="true">←</span></a>
       </section>
         <div id="tab-learn" role="tabpanel"></div>
         <div id="tab-explore" role="tabpanel" hidden></div>
@@ -134,6 +135,7 @@ body[data-station="cochlea"] .e3-bridge,body[data-station="hair-cells"] .e3-brid
       const from = document.body.dataset.station === "hair-cells" ? "hair-cells" : "cochlea";
       document.getElementById("cochlea-m8").href = "module-8.html?lang=" + lang + "&from=" + from + "#l19";
       document.getElementById("cochlea-corti").href = "index.html?lang=" + lang + "&stage=hair-cells";
+      document.getElementById("corti-cochlea").href = "index.html?lang=" + lang + "&stage=cochlea";
     }
     new MutationObserver(syncHairCellRoutes).observe(document.documentElement,{attributes:true,attributeFilter:["data-lang"]});
     new MutationObserver(syncHairCellRoutes).observe(document.body,{attributes:true,attributeFilter:["data-station"]});
