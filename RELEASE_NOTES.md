@@ -2,6 +2,13 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## Unified cochlea & hair-cell anatomy — 2026-12-08
+
+- [Live integrated model](https://wyr186.github.io/speech-hearing-science/index.html?lang=mixed&stage=cochlea&v=6f7a81d): the cochlea and Organ of Corti now share one persistent 3D scene. Representative samples of one inner and three outer hair-cell rows follow the basilar membrane in the scala media, with supporting cells and stereocilia. A higher-detail patch is permanently mounted at a fixed anatomical location rather than cloned, swapped, or relocated with frequency. The same patch is visible in unrolled and spiral forms.
+- The contextual entry and station controls approach that site and zoom into the existing geometry; the return link zooms out to the same cochlea. Chamber-wall transparency and ion-particle size are adjusted for a clear close-up without removing the basilar membrane or the surrounding anatomy. Existing hair-cell lesson and M8 review lab remain intact.
+- Educational model with representative cell counts, exaggerated scale and displacement; not a specimen scan or a diagnostic tool.
+- Commits: [shared geometry `2cde99a`](https://github.com/WYR186/speech-hearing-science/commit/2cde99a4d43805699a906231f0a121aa858e3863), [navigation `bae49e4`](https://github.com/WYR186/speech-hearing-science/commit/bae49e4e1bc173a7a84e1f76b8799754f17656c8), [close-up rendering `7076806`](https://github.com/WYR186/speech-hearing-science/commit/70768069cfd9fb57ce2d934360e289d6ec272b74), [deployed `6f7a81d`](https://github.com/WYR186/speech-hearing-science/commit/6f7a81dc67ec888ca63bde672aee9634fe15a915). [Pages run #14](https://github.com/WYR186/speech-hearing-science/actions/runs/48194556090) succeeded. JavaScript syntax passed; live browser verified the versioned script, unrolled-to-hair-cell zoom, reverse zoom, spiral morph and spiral-to-hair-cell zoom, and no browser console errors or warnings in the checked views. Workflow emitted an existing Node.js 20 deprecation warning; mobile and expanded regression testing were not performed in this change.
+
 ## Continuous cochlea-to-Corti zoom — 2026-12-08
 
 - [Live cochlea](https://wyr186.github.io/speech-hearing-science/index.html?lang=mixed&stage=cochlea): direct rail clicks and the contextual Organ of Corti entry now target the selected-frequency location along the basilar membrane (within scala media), highlight the local cross-section, and zoom toward an embedded, scaled copy of the existing Corti model. The surrounding cochlear context fades as the model reaches the matched camera pose. Reduced-motion and 2D modes retain instant navigation.
