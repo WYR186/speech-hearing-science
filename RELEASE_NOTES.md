@@ -2,6 +2,13 @@
 
 **GitHub Pages:** [Open the interactive review website](https://wyr186.github.io/speech-hearing-science/)
 
+## 3D auditory pathway — 2026-12-09
+
+- [Live 3D pathway](https://wyr186.github.io/speech-hearing-science/index.html?lang=mixed&stage=pathway&v=61b478e): station 6 now uses a rotatable WebGL scene instead of forcing a flat diagram. Includes bilateral cochleae, auditory nerves, brainstem, cerebellum, thalamus and cerebral hemispheres; paired relay anchors and animated ascending, crossing, bypass and descending tracts. Existing bilingual tasks and 2D step-view fallback are retained.
+- Anatomical teaching schematic, not a specimen scan. The nerve-to-brain camera transition is still a separate scene; continuous multiscale integration and finer anatomical surface detail remain future work.
+- Commits: [3D scene `afa2706`](https://github.com/WYR186/speech-hearing-science/commit/afa27063482c67ae49c106c7a1865c4d2cc326b7), [deployed entry `61b478e`](https://github.com/WYR186/speech-hearing-science/commit/61b478ec9c20a16b2782bba86eebc140dd78170b). [Pages run #15](https://github.com/WYR186/speech-hearing-science/actions/runs/48241782061) succeeded.
+- Tests: JavaScript syntax and actual Three.js geometry construction (16 bilateral anchors, finite geometry); live desktop WebGL and labels, bypass and descending controls, 2D toggle and return to 3D. No console warnings/errors in the checked view. Mobile and full regression testing were not performed.
+
 ## Unified cochlea & hair-cell anatomy — 2026-12-08
 
 - [Live integrated model](https://wyr186.github.io/speech-hearing-science/index.html?lang=mixed&stage=cochlea&v=6f7a81d): the cochlea and Organ of Corti now share one persistent 3D scene. Representative samples of one inner and three outer hair-cell rows follow the basilar membrane in the scala media, with supporting cells and stereocilia. A higher-detail patch is permanently mounted at a fixed anatomical location rather than cloned, swapped, or relocated with frequency. The same patch is visible in unrolled and spiral forms.
